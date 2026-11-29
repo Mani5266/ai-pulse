@@ -1,0 +1,116 @@
+{
+  "covers_since": "2026-11-28T10:06:11.074652Z",
+  "day": "2026-11-29",
+  "generated_at": "2026-11-29T10:07:40.600265Z",
+  "stats": {
+    "articles": 447,
+    "duplicates_removed": 0,
+    "events": 14,
+    "events_shortlisted": 14,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 19,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 89.5
+  },
+  "stories": [
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.92,
+      "developer_impact": "Developers can integrate a single LLM to generate and subsequently edit visual assets via code, simplifying toolchains and enabling dynamic, programmable graphics within existing backend or AI systems.",
+      "event_id": "evt_e9d4642a1f7c3555",
+      "first_seen": "2026-11-28T17:45:40Z",
+      "headline": "Frontier LLMs (late 2026) generate code-defined images and 3D models, enabling editable AI illustrations",
+      "last_updated": "2026-11-28T17:45:40Z",
+      "score": 5.788,
+      "sources": [
+        {
+          "source_id": "simon-willison",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        }
+      ],
+      "what_happened": "LLMs released in the second half of 2026 show markedly improved visual reasoning and creative design capabilities. When prompted, these text‑output models can produce 2D images or 3D models that are defined as code, yielding results that are both useful and often aesthetically impressive. Because the output is code‑based, it can be further edited programmatically.",
+      "why_it_matters": "Code‑driven visual outputs let users refine and adapt AI‑generated graphics without rerunning a separate image model, streamlining iterative design workflows and reducing reliance on dedicated image generators. This bridges language and visual creation, potentially accelerating prototyping and content creation pipelines."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.3,
+      "developer_impact": "Potential need to refine prompting strategies for Claude when generating code, though specific recommendations are not provided in the available document.",
+      "event_id": "evt_82d791fb8b445f86",
+      "first_seen": "2026-11-28T10:37:40Z",
+      "headline": "Preliminary Study Examines Effect of Task Framing on Claude Code Generation",
+      "last_updated": "2026-11-28T10:37:40Z",
+      "score": 3.677,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        }
+      ],
+      "what_happened": "A new preliminary study was posted investigating whether the way tasks are framed influences how the Claude AI model produces code. The study is discussed on Hacker News under the title 'Does Task Framing Change How Claude Code Works?'.",
+      "why_it_matters": "If task framing alters Claude's coding behavior, it could affect how developers prompt the model for reliable code output, potentially requiring adjustments to prompt design or evaluation methods."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.7,
+      "event_id": "evt_3b601806e50ea410",
+      "first_seen": "2026-11-28T14:00:00Z",
+      "headline": "Sakana AI targets industrial competitiveness with homegrown AI models",
+      "last_updated": "2026-11-28T14:00:00Z",
+      "score": 3.112,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        }
+      ],
+      "what_happened": "Sakana AI's CEO stated that the company's homegrown AI models are intended to serve purposes beyond Japan's national security, specifically aiming to boost the country's industrial competitiveness.",
+      "why_it_matters": "If successful, the initiative could strengthen Japan's domestic AI capabilities, reduce reliance on foreign AI technologies, and enhance the competitiveness of Japanese industries in the global market."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.9,
+      "event_id": "evt_e03d97fc25a0e7e7",
+      "first_seen": "2026-11-28T20:19:37Z",
+      "headline": "Browser-based live replica of San Francisco International Airport released",
+      "last_updated": "2026-11-28T20:19:37Z",
+      "score": 3.032,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "url": "https://tinysfo.com/"
+        }
+      ],
+      "what_happened": "A developer posted a Show HN project that creates a tiny, interactive replica of San Francisco International Airport (SFO) that runs entirely in a web browser. The simulation includes live aircraft positions, real air traffic control data, custom aircraft liveries, the airport's AirTrain system, BART connections, and numerous easter eggs.",
+      "why_it_matters": "The project demonstrates that complex, real‑time aviation data and transportation infrastructure can be visualized and interacted with directly in the browser, showcasing the capabilities of modern web technologies for live simulation and data integration."
+    },
+    {
+      "category": "product",
+      "claims": [],
+      "confidence": 0.9,
+      "event_id": "evt_8f57e8b29d474fb6",
+      "first_seen": "2026-11-28T18:54:58Z",
+      "headline": "Samsung tests 'Recompose' feature to adjust photo angle post-capture in One UI 9.5 beta",
+      "last_updated": "2026-11-28T18:54:58Z",
+      "score": 3.002,
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+        }
+      ],
+      "what_happened": "Android Authority discovered code in the One UI 9.5 beta referring to a feature called Recompose. The code is in Samsung's Photo Editor app and extends the existing Move tool, allowing users to toggle a mode that can change the angle of photos after they have been taken.",
+      "why_it_matters": "If released, the ability to re‑angle photos after capture could reduce the need for retakes, streamline user photo‑editing workflows, and set a new expectation for on‑device image manipulation capabilities."
+    }
+  ]
+}
