@@ -1,0 +1,118 @@
+{
+  "covers_since": "2026-11-29T11:23:40.194121Z",
+  "day": "2026-11-30",
+  "generated_at": "2026-11-30T11:26:25.578439Z",
+  "stats": {
+    "articles": 523,
+    "duplicates_removed": 0,
+    "events": 93,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 26,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 165.4
+  },
+  "stories": [
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.6,
+      "event_id": "evt_add8b916ddb00172",
+      "first_seen": "2026-11-30T05:00:00Z",
+      "headline": "Trident introduces a three‑LLM architecture to protect dynamic AI agents from prompt injection",
+      "last_updated": "2026-11-30T05:00:00Z",
+      "score": 6.24,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+          "url": "https://arxiv.org/abs/2611.35150"
+        }
+      ],
+      "what_happened": "Researchers announced Trident, a tri‑LLM system designed to secure dynamic, agentic AI applications against indirect prompt injection attacks. The architecture builds on prior system‑level defenses such as planning restrictions, information‑flow control, tool policies, and human approval.",
+      "why_it_matters": "Indirect prompt injection can cause AI agents to act on malicious inputs, compromising safety and reliability. A dedicated architecture aims to reduce this risk, improving trustworthiness of AI‑driven software, autonomous vehicles, and other critical systems."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.6,
+      "developer_impact": "Backend and AI engineers may need to redesign inference pipelines to support split computation between edge servers and devices, incorporate model compression, and manage resource allocation for hybrid deployment.",
+      "event_id": "evt_694716594e1efa59",
+      "first_seen": "2026-11-30T05:00:00Z",
+      "headline": "Hybrid inference scheme proposed for diffusion-based AIGC on mobile edge networks",
+      "last_updated": "2026-11-30T05:00:00Z",
+      "score": 5.99,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-lg",
+          "title": "A Novel Hybrid Inference Scheme for Diffusion-Based AIGC Services in MEC Networks",
+          "url": "https://arxiv.org/abs/2611.35010"
+        }
+      ],
+      "what_happened": "Researchers introduced a novel hybrid inference scheme that combines edge server and user‑equipment processing to run generative diffusion models for AI‑generated content in mobile edge computing (MEC) environments, aiming to make inference more efficient.",
+      "why_it_matters": "More efficient diffusion‑model inference at the edge can lower latency and resource use, enabling adaptive, flexible AIGC services closer to users and reducing reliance on central cloud resources."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.85,
+      "developer_impact": "Implementing TSC requires adding a summarization step (using an LLM) and a translation step for each English source document in the data pipeline, altering how multilingual pretraining corpora are assembled.",
+      "event_id": "evt_20c26706b11d6e02",
+      "first_seen": "2026-11-30T05:00:00Z",
+      "headline": "Translated Summary Conditioning introduced for multilingual LLM pretraining",
+      "last_updated": "2026-11-30T05:00:00Z",
+      "score": 5.89,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "title": "Translated Summary Conditioning for Multilingual Large Language Model Pretraining",
+          "url": "https://arxiv.org/abs/2611.35466"
+        }
+      ],
+      "what_happened": "The paper proposes Translated Summary Conditioning (TSC), a pretraining data construction method that creates a one‑sentence summary for each English document using a large language model, then translates that summary into a target language to be combined with non‑translated data.",
+      "why_it_matters": "By summarizing before translation, TSC aims to reduce the amount of text that must be machine‑translated while preserving essential information, potentially improving the efficiency and quality of multilingual large language model pretraining where translated data is scarce."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.73,
+      "developer_impact": "Developers can integrate a zero‑training retrieval component that works directly on knowledge‑graph hops, simplifying backend pipelines for RAG systems and possibly lowering latency and resource costs.",
+      "event_id": "evt_ee60dee2ab81ea53",
+      "first_seen": "2026-11-30T05:00:00Z",
+      "headline": "SHREK introduces a training‑free, local hop‑chain retriever for knowledge‑graph evidence",
+      "last_updated": "2026-11-30T05:00:00Z",
+      "score": 5.84,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "title": "SHREK: Scoring Hop-chains for Retrieval of Evidence over Knowledge Graphs",
+          "url": "https://arxiv.org/abs/2611.35414"
+        }
+      ],
+      "what_happened": "The paper presents SHREK (Scoring Hop‑chains for Retrieval of Evidence over Knowledge Graphs), a training‑free retriever that stays local to entities named in a question and scores hop‑chains without walking the entire graph, unlike prior systems such as HippoRAG 2 that traverse the whole graph and use LLM filtering and dense‑retrieval fallback.",
+      "why_it_matters": "By limiting traversal to local hop‑chains, SHREK aims to reduce computational overhead and reliance on retrieval‑time LLM filtering, potentially making multi‑hop question answering in retrieval‑augmented generation more efficient and scalable."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "The approach suggests new workflows for integrating LLM-driven assertion generation into verification pipelines, and highlights specific failure patterns developers must monitor when applying LLM agents to RTL proof tasks.",
+      "event_id": "evt_0d90d8328199172e",
+      "first_seen": "2026-11-30T05:00:00Z",
+      "headline": "New method uses agentic LLMs to construct helper assertions for scaling RTL formal verification",
+      "last_updated": "2026-11-30T05:00:00Z",
+      "score": 5.79,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+          "url": "https://arxiv.org/abs/2611.35233"
+        }
+      ],
+      "what_happened": "Researchers presented a technique that builds helper assertions via an agentic process to address scaling challenges in formal verification of complex RTL designs. They model proof graphs that capture dependencies between target properties and helper assertions, and they identify three recurring failure modes of LLM agents in this context.",
+      "why_it_matters": "Helper assertions are critical for resolving target properties that can otherwise remain unsolved for months. Improving their automated construction can accelerate verification cycles, reduce manual effort, and enable verification of larger designs."
+    }
+  ]
+}
