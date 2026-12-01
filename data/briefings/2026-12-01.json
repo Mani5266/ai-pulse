@@ -1,0 +1,119 @@
+{
+  "covers_since": "2026-11-30T19:00:03.469793Z",
+  "day": "2026-12-01",
+  "generated_at": "2026-12-01T19:02:18.494484Z",
+  "stats": {
+    "articles": 523,
+    "duplicates_removed": 0,
+    "events": 131,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 26,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 135.0
+  },
+  "stories": [
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.4,
+      "developer_impact": "Developers can download and experiment with the open DR Tulu 2 model from Hugging Face for their own research or application development.",
+      "event_id": "evt_4429878c784dc5cc",
+      "first_seen": "2026-12-01T15:56:55Z",
+      "headline": "Open-source DR Tulu 2 research agent released, trained on diverse simulated environments",
+      "last_updated": "2026-12-01T15:56:55Z",
+      "score": 7.048,
+      "sources": [
+        {
+          "source_id": "huggingface-blog",
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+        }
+      ],
+      "what_happened": "Hugging Face announced the release of DR Tulu 2, an open deep research agent that has been trained across a variety of simulated environments.",
+      "why_it_matters": "An openly available agent trained in many simulated settings gives the research community a ready‑to‑use model for studying and advancing agent behavior, potentially speeding up experimentation and reproducibility in AI research."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Developers can integrate AWX to orchestrate multiple LLMs of varying capabilities, potentially reducing inference costs and simplifying the management of heterogeneous model stacks without sacrificing performance.",
+      "event_id": "evt_e448a1c8e55ee4c8",
+      "first_seen": "2026-12-01T05:00:00Z",
+      "headline": "AWX framework coordinates heterogeneous LLMs to match frontier model accuracy at lower cost",
+      "last_updated": "2026-12-01T05:00:00Z",
+      "score": 6.54,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-lg",
+          "title": "Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence",
+          "url": "https://arxiv.org/abs/2611.37962"
+        }
+      ],
+      "what_happened": "The paper introduces Agent Weaver eXtreme (AWX), a domain‑agnostic framework that orchestrates heterogeneous large language models using swarm‑intelligence‑inspired stigmergic signals. AWX reportedly achieves accuracy comparable to state‑of‑the‑art frontier LLMs while using a fraction of the computational cost, thereby shifting the cost‑quality Pareto frontier for multi‑tier LLM deployments.",
+      "why_it_matters": "Production deployments of LLMs currently face a trade‑off: the most capable models are expensive, and cheaper alternatives can be unreliable. By delivering frontier‑level accuracy at reduced cost, AWX could make high‑quality inference more economically viable, lowering operational expenses and enabling broader use of advanced models."
+    },
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Developers can provision the new P7 UltraServer or Vera Rubin instances on EC2, use NVIDIA’s software stack for training/inference, and leverage the hardware acceleration for agentic AI projects without needing specialized hardware procurement.",
+      "event_id": "evt_ebd0cfe65adb5a4c",
+      "first_seen": "2026-12-01T18:00:22Z",
+      "headline": "NVIDIA Vera Rubin platform now generally available on AWS EC2 P7 UltraServers",
+      "last_updated": "2026-12-01T18:00:22Z",
+      "score": 6.398,
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        }
+      ],
+      "what_happened": "NVIDIA and Amazon Web Services announced that the Vera Rubin AI platform, including the NVL72 system, is now generally available as EC2 P7 UltraServer instances on Amazon EC2, providing accelerated compute for model training, inference, and agentic AI.",
+      "why_it_matters": "The GA release gives AWS customers direct access to NVIDIA’s latest AI hardware without managing on‑premise servers, enabling faster development of large‑scale models and agentic AI workloads and potentially lowering infrastructure costs."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.85,
+      "developer_impact": "Developers can integrate GeoNeMo into their AI pipelines to create custom geospatial models and agents, leveraging NVIDIA’s hardware and software ecosystem to build faster, more scalable satellite‑data applications.",
+      "event_id": "evt_8edc021ed3b536e5",
+      "first_seen": "2026-12-01T10:00:47Z",
+      "headline": "NVIDIA releases GeoNeMo toolkit to accelerate satellite data analysis",
+      "last_updated": "2026-12-01T10:00:47Z",
+      "score": 6.048,
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+          "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/"
+        }
+      ],
+      "what_happened": "NVIDIA announced GeoNeMo, an open toolkit that enables developers to build geospatial foundation models and autonomous agents for processing satellite imagery. The toolkit is designed to reduce the time required to turn raw satellite observations into actionable insights, which previously could take hours or days.",
+      "why_it_matters": "Faster processing of satellite data can improve real‑time detection of wildfires, crop monitoring, and disaster response, potentially reducing damage and saving lives by delivering insights more quickly to communities and authorities."
+    },
+    {
+      "category": "infrastructure",
+      "claims": [],
+      "confidence": 0.7,
+      "developer_impact": "Developers working on quantum‑computing workloads may need to integrate NVIDIA's Groq 3 LPX hardware and associated software stack to exploit the reported performance gains, but no specific API changes are detailed.",
+      "event_id": "evt_bbca157462792c02",
+      "first_seen": "2026-12-01T10:00:02Z",
+      "headline": "NVIDIA reports Groq 3 LPX achieves up to 5× accuracy and 14× speed boost in quantum error‑correction decoding",
+      "last_updated": "2026-12-01T10:00:02Z",
+      "score": 5.972,
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+          "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/"
+        }
+      ],
+      "what_happened": "NVIDIA says its Groq 3 LPX system, originally built for inference, has been applied to quantum error‑correction decoding and delivers up to five times higher accuracy and nearly fourteen times faster performance than previous approaches, according to the company's announcement.",
+      "why_it_matters": "Higher accuracy and faster decoding of quantum error‑correction algorithms could reduce the overhead required for fault‑tolerant quantum computing, potentially speeding the development of practical quantum processors."
+    }
+  ]
+}
