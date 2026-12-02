@@ -1,0 +1,107 @@
+{
+  "covers_since": "2026-12-01T19:00:03.469793Z",
+  "day": "2026-12-02",
+  "generated_at": "2026-12-02T05:13:24.850686Z",
+  "stats": {
+    "articles": 493,
+    "duplicates_removed": 25,
+    "events": 22,
+    "events_shortlisted": 20,
+    "feeds_failed": 1,
+    "feeds_ok": 24,
+    "model_calls": 26,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 131.6
+  },
+  "stories": [
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Developers can now integrate private \"Spaces\" into their AT Protocol‑based apps, using new APIs or access‑control mechanisms to create and manage group‑restricted data, which may require changes to data storage, authentication, and permission handling.",
+      "event_id": "evt_0d7d2ed84f91dc41",
+      "first_seen": "2026-12-01T20:48:54Z",
+      "headline": "AT Protocol launches Spaces public beta, adding private data sharing",
+      "last_updated": "2026-12-01T20:48:54Z",
+      "score": 5.888,
+      "sources": [
+        {
+          "source_id": "simon-willison",
+          "title": "AT Protocol: The Spaces Public Beta is Now Live",
+          "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/"
+        }
+      ],
+      "what_happened": "AT Protocol announced the public beta of \"Spaces,\" a new feature that introduces a model for private and selectively shared data on the AT Protocol network, which previously only allowed fully public publishing that was mirrored across the public network.",
+      "why_it_matters": "By enabling private and group‑specific data sharing, Spaces expands the open social internet, allowing applications to support confidential conversations, niche communities, and use cases that require controlled visibility, potentially increasing the protocol's utility and adoption."
+    },
+    {
+      "category": "infrastructure",
+      "claims": [],
+      "confidence": 0.6,
+      "developer_impact": "Developers will gain access to open‑source robot and navigation models and a certified chip, requiring integration of new APIs and toolchains for robot control, perception, and safety compliance.",
+      "event_id": "evt_c0c7287ee59eac7c",
+      "first_seen": "2026-12-02T01:19:00Z",
+      "headline": "NVIDIA unveils open humanoid robot models, navigation tools, and safety‑certified chip at GTC",
+      "last_updated": "2026-12-02T01:19:00Z",
+      "score": 5.873,
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+          "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+        }
+      ],
+      "what_happened": "At GTC in Washington, D.C., NVIDIA’s vice president of physical AI simulation, Rev Lebaredian, announced several new offerings: open models for humanoid robots, open navigation models, a safety‑certified robot processor chip, and a research‑grade humanoid built in partnership with Agile Robots.",
+      "why_it_matters": "The announcements signal NVIDIA’s push into the next technology wave—physical AI—aiming to accelerate robot development and integrate machines with human‑centered manufacturing, potentially reshaping how factories adopt AI‑driven automation."
+    },
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.6,
+      "developer_impact": "Developers can provision EC2 instances with Vera Rubin to run advanced AI workloads, requiring integration with NVIDIA's software stack on AWS.",
+      "event_id": "evt_ebd0cfe65adb5a4c",
+      "first_seen": "2026-12-01T18:00:22Z",
+      "headline": "NVIDIA and AWS launch Vera Rubin AI platform on EC2",
+      "last_updated": "2026-12-01T18:00:22Z",
+      "score": 5.748,
+      "sources": [],
+      "what_happened": "NVIDIA and Amazon Web Services announced that the Vera Rubin platform is now generally available on Amazon EC2, enabling customers to run agentic and physical AI workloads using NVIDIA's technology.",
+      "why_it_matters": "General availability makes the platform accessible to a broader set of users, allowing scalable deployment of advanced AI models on cloud infrastructure and potentially accelerating development of agentic and physical AI applications."
+    },
+    {
+      "category": "open_source",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Developers gain access to larger, more diverse robot datasets for training and testing AI models, potentially lowering data collection costs and opening new application opportunities.",
+      "event_id": "evt_b09ee60cd6b9e041",
+      "first_seen": "2026-12-01T20:50:04Z",
+      "headline": "Open-source robotics data sharing surges, per Hugging Face report",
+      "last_updated": "2026-12-01T20:50:04Z",
+      "score": 4.947,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "There’s a lot of open-source robotics data all of a sudden",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+        }
+      ],
+      "what_happened": "Hugging Face's semi-annual State of Open Source report highlights a giant rise in people sharing data from their robots, indicating a sudden increase in open-source robotics datasets.",
+      "why_it_matters": "The influx of publicly available robotics data can speed up research and development of robot perception, control, and AI models, enabling faster iteration and broader collaboration across the robotics community."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.4,
+      "developer_impact": "Developers gain access to a dedicated framework for constructing geospatial AI agents, which may simplify integration of satellite and Earth‑observation data into their applications and shorten the prototyping cycle.",
+      "event_id": "evt_8edc021ed3b536e5",
+      "first_seen": "2026-12-01T10:00:47Z",
+      "headline": "NVIDIA launches GeoNeMo platform for building geospatial AI agents",
+      "last_updated": "2026-12-01T10:00:47Z",
+      "score": 4.847,
+      "sources": [],
+      "what_happened": "NVIDIA announced GeoNeMo, a new platform that assists developers in building agents designed to accelerate geospatial intelligence tasks ranging from Earth‑based analysis to orbital data processing.",
+      "why_it_matters": "By providing tools to speed the creation of geospatial AI agents, GeoNeMo could reduce development time for applications that analyze satellite imagery and other spatial data, potentially improving responsiveness and insight in fields such as mapping, environmental monitoring, and defense."
+    }
+  ]
+}
