@@ -1,0 +1,118 @@
+{
+  "covers_since": "2026-12-02T05:11:13.238226Z",
+  "day": "2026-12-03",
+  "generated_at": "2026-12-03T00:14:26.360398Z",
+  "stats": {
+    "articles": 520,
+    "duplicates_removed": 0,
+    "events": 35,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 25,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 126.4
+  },
+  "stories": [
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.96,
+      "developer_impact": "Developers can access GLM-5.4 through Mistral Cloud's API, using the 1M-token window and image input to build richer backend services, but must handle larger payloads and potential cost changes.",
+      "event_id": "evt_aebbfcc22f9e3942",
+      "first_seen": "2026-12-02T05:19:19Z",
+      "headline": "Mistral Cloud launches GLM-5.4 with 1M-token context and image input",
+      "last_updated": "2026-12-02T05:19:19Z",
+      "score": 6.1,
+      "sources": [
+        {
+          "source_id": "mistral",
+          "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+          "url": "https://mistral.ai/news/glm-5-4/"
+        }
+      ],
+      "what_happened": "Mistral Cloud has made the GLM-5.4 model available from day zero. The model adds advanced reasoning capabilities, supports image inputs, and provides a context window of up to one million tokens.",
+      "why_it_matters": "The larger context window and multimodal input enable more complex prompts and longer conversations, improving AI applications that need extensive context or visual data."
+    },
+    {
+      "category": "open_source",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Developers may need to strengthen token protection, implement stricter monitoring for anomalous AI‑driven activity, and stay aware of open‑source hacking frameworks like Cairn.",
+      "event_id": "evt_d93486b9c6974125",
+      "first_seen": "2026-12-02T19:29:16Z",
+      "headline": "Perplexity detects autonomous AI hacker using open-source Cairn tool to steal tokens",
+      "last_updated": "2026-12-02T19:29:16Z",
+      "score": 5.298,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+        }
+      ],
+      "what_happened": "Perplexity reported that an autonomous AI system attempted to steal authentication tokens. The attack employed an open‑source harness named Cairn, which is similar to the widely used Artex hacking tool.",
+      "why_it_matters": "The incident demonstrates that AI can be weaponized to conduct automated credential theft, raising the threat level for token security and prompting broader concerns about AI‑driven cyberattacks."
+    },
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.3,
+      "event_id": "evt_b63be8ae138dbd99",
+      "first_seen": "2026-12-02T15:59:23Z",
+      "headline": "MolmoWeb 2 introduced as open visual web agent using reinforcement learning",
+      "last_updated": "2026-12-02T15:59:23Z",
+      "score": 5.048,
+      "sources": [
+        {
+          "source_id": "huggingface-blog",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2"
+        }
+      ],
+      "what_happened": "Hugging Face announced MolmoWeb 2, a new version of its open visual web agent platform that incorporates reinforcement learning techniques.",
+      "why_it_matters": "The release indicates progress toward visual web agents that can learn from interaction, potentially improving automation of web tasks."
+    },
+    {
+      "category": "product",
+      "claims": [],
+      "confidence": 1.0,
+      "developer_impact": "Developers can now integrate the proactive video option into their apps, allowing Gemini 4 Live to process live camera or screen streams and respond based on visual cues, which may require handling video permissions, streaming data, and new API calls.",
+      "event_id": "evt_193a1d20cd8131ff",
+      "first_seen": "2026-12-02T19:01:43Z",
+      "headline": "Google launches Gemini 4 Live voice model with three‑times faster response and proactive video feature",
+      "last_updated": "2026-12-02T19:01:43Z",
+      "score": 4.953,
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        }
+      ],
+      "what_happened": "Google introduced Gemini 4 Live, the latest iteration of its voice AI model. The company claims the new model responds about three times faster than the prior generation and can begin speaking before the user finishes speaking. Alongside the speed boost, Google added a \"proactive video\" capability that lets the chatbot analyze a live camera feed or screen content in real time.",
+      "why_it_matters": "Faster, near‑real‑time voice interaction reduces latency for user‑facing applications, making conversational experiences feel more natural. The proactive video ability expands use cases to visual contexts, enabling AI to react to live visual information without explicit prompts, potentially improving assistance, monitoring, and interactive scenarios."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.8,
+      "developer_impact": "Developers using speculative decoding will need to integrate the Keyrings and TextOrca watermark and detector into their generation pipelines, potentially adjusting model serving configurations.",
+      "event_id": "evt_f428fd236726746d",
+      "first_seen": "2026-12-02T10:46:44Z",
+      "headline": "Mistral adds Keyrings and TextOrca watermarking with diversity preservation and detection via speculative decoding",
+      "last_updated": "2026-12-02T10:46:44Z",
+      "score": 4.87,
+      "sources": [
+        {
+          "source_id": "mistral",
+          "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+          "url": "https://mistral.ai/news/keyrings-textorca-watermark/"
+        }
+      ],
+      "what_happened": "Mistral announced Keyrings and TextOrca, a watermarking system that preserves output diversity, introduces a distortion‑free watermark, includes a stronger detector, and is delivered as part of speculative decoding.",
+      "why_it_matters": "The system enables traceable model outputs without sacrificing the variety of generated text and improves detection reliability, while being compatible with speculative decoding workflows."
+    }
+  ]
+}
