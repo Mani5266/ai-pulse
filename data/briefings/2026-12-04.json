@@ -1,0 +1,192 @@
+{
+  "covers_since": "2026-12-03T03:00:49.707949Z",
+  "day": "2026-12-04",
+  "generated_at": "2026-12-04T03:03:31.822927Z",
+  "stats": {
+    "articles": 523,
+    "duplicates_removed": 0,
+    "events": 129,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 27,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 162.1
+  },
+  "stories": [
+    {
+      "category": "infrastructure",
+      "claims": [
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-ai"
+          ],
+          "text": "The paper titled \"Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval\" is listed on arXiv with identifier 2612.02850v1."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-ai"
+          ],
+          "text": "The paper presents Nemotron 3 Embed and Nemotron 3.5 Embed and Rerank, a family of open-weight retrieval models spanning multilingual text retrieval, visual document retrieval, and reranking."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-ai"
+          ],
+          "text": "The Nemotron family provides embedding and reranking models at 8 billion and 1 billion parameter scales."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-ai"
+          ],
+          "text": "Nemotron 3 Embed establishes multilingual text representations through backbone adaptation and retrieval training."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-ai"
+          ],
+          "text": "Nemotron 3.5 Embed extends the models to document images while preserving their performance."
+        }
+      ],
+      "confidence": 0.78,
+      "developer_impact": "Developers can download and run the 1B‑ or 8B‑parameter embedding and reranking models on their own hardware, enabling custom pipelines for text and image document search, and allowing fine‑tuning or integration into existing AI stacks.",
+      "event_id": "evt_3d2697b636d74b83",
+      "first_seen": "2026-11-26T05:05:36Z",
+      "headline": "Nemotron 3 and 3.5 Embed/Rerank models released as open-weight multilingual and multimodal retrieval systems",
+      "last_updated": "2026-12-03T05:00:00Z",
+      "score": 6.622,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+          "url": "https://arxiv.org/abs/2612.02850"
+        }
+      ],
+      "what_happened": "The authors announced Nemotron 3 Embed and Nemotron 3.5 Embed and Rerank, a family of open-weight retrieval models covering multilingual text retrieval, visual document retrieval, and reranking. The models are offered at two scales, roughly 8 billion and 1 billion parameters. Nemotron 3 Embed creates multilingual text embeddings via backbone adaptation and retrieval training, while Nemotron 3.5 Embed extends the approach to document images.",
+      "why_it_matters": "Providing state‑of‑the‑art retrieval capabilities as open-weight models lets developers integrate high‑quality multilingual and multimodal search without relying on closed APIs, potentially lowering cost and increasing customizability for backend and AI services."
+    },
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Developers can now issue instruction messages and adjust tool configurations mid‑conversation without restarting the interaction, enabling more interactive and controllable AI workflows.",
+      "event_id": "evt_4346a676d698d15a",
+      "first_seen": "2026-12-03T18:00:00Z",
+      "headline": "Google Gemini API adds mid-conversation instruction support",
+      "last_updated": "2026-12-03T18:00:00Z",
+      "score": 6.05,
+      "sources": [
+        {
+          "source_id": "google-ai",
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+        }
+      ],
+      "what_happened": "Google announced a preview of mid-conversation instruction and tool changes in the Gemini API, allowing developers to send new instructions and modify tool usage while a conversation is ongoing.",
+      "why_it_matters": "The feature lets AI assistants adapt their behavior dynamically during a session, improving flexibility and responsiveness for complex or evolving tasks."
+    },
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.7,
+      "developer_impact": "Developers can download and integrate MedGemma 2 into their backend pipelines, potentially improving performance on health tasks without licensing costs.",
+      "event_id": "evt_852ae66f47e66952",
+      "first_seen": "2026-12-03T17:11:00Z",
+      "headline": "Google Research releases MedGemma 2, an open health‑AI model",
+      "last_updated": "2026-12-03T17:11:00Z",
+      "score": 5.7,
+      "sources": [
+        {
+          "source_id": "google-research",
+          "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+        }
+      ],
+      "what_happened": "Google Research announced MedGemma 2, described as its most capable open‑source model for health AI developers.",
+      "why_it_matters": "The model provides a publicly available, high‑performance foundation for building medical and health‑related AI applications, lowering dependence on proprietary or less capable alternatives."
+    },
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.95,
+      "event_id": "evt_1ccb733e36ad74d3",
+      "first_seen": "2026-12-03T12:00:09Z",
+      "headline": "Mistral launches Crash Dynamics system for millimeter-accurate crash trajectory prediction",
+      "last_updated": "2026-12-03T12:00:09Z",
+      "score": 5.7,
+      "sources": [
+        {
+          "source_id": "mistral",
+          "title": "Introducing Mistral Crash Dynamics.",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/"
+        }
+      ],
+      "what_happened": "Mistral introduced Mistral Crash Dynamics (also called Crashtral), a tool that can predict full-vehicle crash trajectories in seconds with millimeter‑scale accuracy.",
+      "why_it_matters": "Predicting full-vehicle crash trajectories in seconds with millimeter‑scale accuracy provides rapid, precise crash data."
+    },
+    {
+      "category": "model_release",
+      "claims": [
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-cl"
+          ],
+          "text": "Long-horizon reinforcement learning for Deep Research agents is challenging to scale."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-cl"
+          ],
+          "text": "Repeated live web search API calls make long rollouts slow and costly."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-cl"
+          ],
+          "text": "Synthesizing realistic tasks beyond entity-centric web questions remains difficult."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-cl"
+          ],
+          "text": "The authors introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL."
+        }
+      ],
+      "confidence": 0.9,
+      "developer_impact": "Provides a reusable simulated search environment that backend and AI engineers can integrate into RL pipelines, reducing dependence on external APIs and enabling more rapid prototyping and testing of long‑horizon agents.",
+      "event_id": "evt_4429878c784dc5cc",
+      "first_seen": "2026-12-01T15:56:55Z",
+      "headline": "DR‑Anything framework introduced to simulate search environments for long‑horizon RL research agents",
+      "last_updated": "2026-12-03T05:00:00Z",
+      "score": 5.697,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+          "url": "https://arxiv.org/abs/2612.02821"
+        }
+      ],
+      "what_happened": "The paper presents DR‑Anything, a new framework that jointly creates research tasks and simulated web‑search environments, allowing deep research agents to perform long‑horizon reinforcement learning without costly live API calls. It builds on prior automatic environment construction for coding agents and aims to overcome scaling limits of real‑time web search.",
+      "why_it_matters": "By replacing live web queries with simulated environments, training becomes faster, cheaper, and more controllable, potentially accelerating research on agents that need to browse, retrieve, and synthesize information over extended horizons."
+    }
+  ]
+}
