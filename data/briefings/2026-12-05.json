@@ -1,0 +1,116 @@
+{
+  "covers_since": "2026-12-04T10:27:41.082032Z",
+  "day": "2026-12-05",
+  "generated_at": "2026-12-05T10:29:47.811642Z",
+  "stats": {
+    "articles": 448,
+    "duplicates_removed": 0,
+    "events": 28,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 25,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 126.7
+  },
+  "stories": [
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Developers can replace Pandoc with a Rust binary that is orders of magnitude smaller and faster, removing the need to install TeX Live for PDF output. This can speed up backend document‑processing services and lower resource usage in containers or serverless functions.",
+      "event_id": "evt_577d91c08063c6e7",
+      "first_seen": "2026-12-04T16:03:19Z",
+      "headline": "Weavon: Rust‑based Pandoc 3.13 drop‑in, 9.3 MB binary, 15‑50× faster, PDF without TeX",
+      "last_updated": "2026-12-04T16:03:19Z",
+      "score": 5.233,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+          "url": "https://github.com/weavon/weavon"
+        }
+      ],
+      "what_happened": "A developer released Weavon, a drop‑in replacement for Pandoc 3.13 written in safe Rust. The macOS ARM64 binary is 9.3 MB (stripped) versus Pandoc’s 195 MB, has no runtime dependencies beyond libSystem, and can generate PDFs without requiring TeX Live. It supports all 52 Pandoc input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax‑highlighting languages, and passes 65,891 of 65,937 Pandoc test cases (≈99.93% compatibility).",
+      "why_it_matters": "The much smaller, faster binary reduces storage and startup costs and eliminates the heavyweight TeX Live dependency for PDF generation, simplifying CI/CD pipelines and server environments that need document conversion. High compatibility means existing Pandoc workflows can switch with minimal changes while gaining performance gains."
+    },
+    {
+      "category": "security",
+      "claims": [],
+      "confidence": 0.9,
+      "event_id": "evt_dd973d177a055e78",
+      "first_seen": "2026-12-04T13:57:34Z",
+      "headline": "DoorDash data breach exposed user addresses after hackers used automated AI tools",
+      "last_updated": "2026-12-04T13:57:34Z",
+      "score": 4.917,
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "title": "DoorDash systems were hacked using ‘automated AI tools’",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+        }
+      ],
+      "what_happened": "DoorDash disclosed that in November its systems were breached by hackers who employed automated AI tools. The attack exposed users' address and contact information, and DoorDash directly contacted affected users.",
+      "why_it_matters": "The breach compromises user privacy and could lead to phishing or other scams. It also demonstrates that AI-driven tools can be weaponized for cyberattacks, raising concerns for security practices across online platforms."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.4,
+      "developer_impact": "Developers may be able to train reasoning models using only input-output pairs, avoiding the collection of detailed rationale annotations and potentially streamlining training pipelines.",
+      "event_id": "evt_056234a9e40888ec",
+      "first_seen": "2026-12-04T16:05:12Z",
+      "headline": "Commitment tuning enables training reasoning models without annotated rationales",
+      "last_updated": "2026-12-04T16:05:12Z",
+      "score": 4.62,
+      "sources": [
+        {
+          "source_id": "google-research",
+          "title": "Commitment tuning: Training reasoning models without annotated rationales",
+          "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+        }
+      ],
+      "what_happened": "A technique called commitment tuning is presented for training reasoning models without the need for annotated rationales, as reported by Google Research.",
+      "why_it_matters": "By removing the requirement for rationales, the approach could lower data annotation costs and simplify the creation of reasoning-capable models."
+    },
+    {
+      "category": "infrastructure",
+      "claims": [],
+      "confidence": 0.7,
+      "event_id": "evt_8f8f6c91d5e9bb95",
+      "first_seen": "2026-12-04T22:07:35Z",
+      "headline": "TSMC invests additional $100 billion in its Arizona chip fab",
+      "last_updated": "2026-12-04T22:07:35Z",
+      "score": 4.167,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        }
+      ],
+      "what_happened": "TSMC announced it will add $100 billion to the investment for its new semiconductor manufacturing facility in Arizona, expanding the project's budget.",
+      "why_it_matters": "The extra funding reflects strong market demand for chips and is intended to increase production capacity, helping address the global chip shortage."
+    },
+    {
+      "category": "security",
+      "claims": [],
+      "confidence": 0.3,
+      "event_id": "evt_98356b0beb3c783e",
+      "first_seen": "2026-12-04T16:00:11Z",
+      "headline": "Hacker News post questions if AI rediscovered an NSA-known cryptographic attack from 2015",
+      "last_updated": "2026-12-04T16:00:11Z",
+      "score": 4.008,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "url": "https://an.dywa.ng/ecc.html"
+        }
+      ],
+      "what_happened": "A discussion on Hacker News raises the question whether an AI system independently rediscovered a cryptographic attack that the NSA has been aware of since 2015.",
+      "why_it_matters": "If the AI did rediscover the attack, it could indicate that AI can uncover vulnerabilities in cryptographic schemes, affecting trust in existing algorithms and prompting further research into AI-driven security analysis."
+    }
+  ]
+}
