@@ -1,0 +1,117 @@
+{
+  "covers_since": "2026-12-05T10:27:41.082032Z",
+  "day": "2026-12-06",
+  "generated_at": "2026-12-06T10:11:35.469448Z",
+  "stats": {
+    "articles": 448,
+    "duplicates_removed": 0,
+    "events": 17,
+    "events_shortlisted": 17,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 23,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 127.9
+  },
+  "stories": [
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.4,
+      "developer_impact": "Provides an AI‑driven assistant that can understand and work with large codebases, potentially integrating into existing development workflows.",
+      "event_id": "evt_415333925118b1a8",
+      "first_seen": "2026-12-05T15:38:36Z",
+      "headline": "Mistral launches Vibe, a coding agent targeting large codebases",
+      "last_updated": "2026-12-05T15:38:36Z",
+      "score": 5.782,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/"
+        }
+      ],
+      "what_happened": "Mistral announced a new product called Vibe, described as a coding agent designed for \"chonky\" (large) codebases.",
+      "why_it_matters": "If effective, Vibe could help developers navigate and modify extensive codebases more efficiently, reducing manual effort."
+    },
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.8,
+      "developer_impact": "Developers can embed the agent via the preview instance (agent.datasette.io) to let users query SQLite data and add chart annotations through natural language, potentially simplifying backend data‑analysis workflows.",
+      "event_id": "evt_bca1cbf98923deb0",
+      "first_seen": "2026-12-05T23:57:34Z",
+      "headline": "Datasette releases AI assistant for SQLite data analysis and chart annotation",
+      "last_updated": "2026-12-05T23:57:34Z",
+      "score": 4.638,
+      "sources": [
+        {
+          "source_id": "simon-willison",
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+        }
+      ],
+      "what_happened": "Datasette introduced Datasette Agent, an AI assistant that can analyze and explore data stored in SQLite databases. The agent integrates with Datasette Charts, allowing users to request annotations on visualizations to explain data gaps.",
+      "why_it_matters": "The tool automates query generation and insight extraction, reducing manual effort for data exploration and improving the interpretability of charts directly within the Datasette platform."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.3,
+      "event_id": "evt_d54e10d2ce1b1b31",
+      "first_seen": "2026-12-06T04:03:56Z",
+      "headline": "Microsoft announces MAI Transcribe 2.5 speech recognition update",
+      "last_updated": "2026-12-06T04:03:56Z",
+      "score": 4.353,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+        }
+      ],
+      "what_happened": "A new version called MAI Transcribe 2.5 was announced, described as the new frontier of speech recognition.",
+      "why_it_matters": "The release indicates ongoing progress in speech‑to‑text capabilities, which could affect applications that rely on accurate transcription."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.92,
+      "developer_impact": "Developers should monitor the upcoming post‑quantum standards and be prepared to integrate new cryptographic libraries as the industry moves toward faster migration, though no immediate code changes are required.",
+      "event_id": "evt_ef9424ed817adb68",
+      "first_seen": "2026-12-05T18:13:53Z",
+      "headline": "OpenAI and Anthropic report longstanding cryptographic weaknesses, urge faster post‑quantum migration",
+      "last_updated": "2026-12-05T18:13:53Z",
+      "score": 4.183,
+      "sources": [
+        {
+          "source_id": "simon-willison",
+          "title": "Quoting Joint statement from OpenAI and Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+        }
+      ],
+      "what_happened": "Researchers at OpenAI and Anthropic, while testing unreleased models, independently discovered weaknesses in the mathematics underlying some internet‑protecting cryptography. The flaws have existed for a long time, do not affect NIST’s post‑quantum standards, and pose no immediate public threat.",
+      "why_it_matters": "The findings highlight that current cryptographic primitives may be weaker than assumed, reinforcing calls from governments to accelerate adoption of post‑quantum cryptography, which uses different mathematical foundations and is considered more secure against future attacks."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.2,
+      "event_id": "evt_9d0b38f897316284",
+      "first_seen": "2026-12-06T00:06:28Z",
+      "headline": "Blog post 'The bitter lesson for agent memory' shared on Hacker News",
+      "last_updated": "2026-12-06T00:06:28Z",
+      "score": 4.082,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        }
+      ],
+      "what_happened": "A blog article titled 'The bitter lesson for agent memory' was posted on Hacker News, receiving 327 points and 110 comments.",
+      "why_it_matters": "The document provides no details about the article's content, so the significance cannot be assessed."
+    }
+  ]
+}
