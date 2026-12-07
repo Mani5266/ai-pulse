@@ -1,0 +1,119 @@
+{
+  "covers_since": "2026-12-06T11:17:23.848547Z",
+  "day": "2026-12-07",
+  "generated_at": "2026-12-07T11:19:33.162382Z",
+  "stats": {
+    "articles": 543,
+    "duplicates_removed": 1,
+    "events": 91,
+    "events_shortlisted": 20,
+    "feeds_failed": 1,
+    "feeds_ok": 24,
+    "model_calls": 25,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 129.3
+  },
+  "stories": [
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.8,
+      "developer_impact": "Provides a ready‑to‑use framework for backend and AI engineers to schedule distributed RL trials, manage sandboxed environments, ensure credential safety, and automatically generate structured training datasets, reducing custom tooling effort.",
+      "event_id": "evt_edc3ea0939331ecd",
+      "first_seen": "2026-12-07T05:00:00Z",
+      "headline": "Nacra introduces open-source platform for large‑scale agent evaluation and RL environment management",
+      "last_updated": "2026-12-07T05:00:00Z",
+      "score": 6.59,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-lg",
+          "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+          "url": "https://arxiv.org/abs/2612.06559"
+        }
+      ],
+      "what_happened": "The paper presents Nacra, an open‑source infrastructure layer that orchestrates interactive agent environments at scale. It handles scheduling of trials across heterogeneous compute resources, isolates infrastructure faults from model failures, versions tasks, protects credentials, and transforms raw trajectories into queryable training data.",
+      "why_it_matters": "By addressing the missing execution layer, Nacra enables researchers and engineers to run massive RL experiments reliably, reuse data efficiently, and reduce engineering overhead, accelerating development and reproducibility of reinforcement‑learning systems."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.85,
+      "developer_impact": "Developers of physics‑based surrogate models can adopt push‑forward training techniques and the SFNO architecture to mitigate error drift in autoregressive pipelines, requiring changes to training loops and possibly new loss functions.",
+      "event_id": "evt_79a0c5e1fde21049",
+      "first_seen": "2026-12-07T05:00:00Z",
+      "headline": "Push-forward training applied to autoregressive SFNO improves steady-state solar wind surrogate accuracy",
+      "last_updated": "2026-12-07T05:00:00Z",
+      "score": 6.04,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-lg",
+          "title": "Bridging the Training-Inference Gap in Steady-State Solar Wind Neural Surrogates",
+          "url": "https://arxiv.org/abs/2612.06461"
+        }
+      ],
+      "what_happened": "Researchers introduced push-forward training for an autoregressive Spherical Fourier Neural Operator (SFNO) that predicts steady‑state solar wind radial velocity from 30 R⊙ to about 1 AU, addressing the error‑accumulation problem typical of autoregressive surrogates.",
+      "why_it_matters": "By reducing the training‑inference gap, the method yields more reliable, computationally cheap solar wind forecasts, which can enhance space‑weather modeling and downstream applications that depend on accurate solar wind data."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.7,
+      "developer_impact": "Developers building research‑oriented AI tools will need to integrate a vector store for document retrieval, expose tuning knobs for retrieval and generation parameters, and provide thorough documentation of the pipeline to ensure reproducibility and trustworthiness.",
+      "event_id": "evt_a2cb0a714fe11bc9",
+      "first_seen": "2026-12-07T05:00:00Z",
+      "headline": "Study shows retrieval‑augmented generation can lower LLM hallucinations in historical newspaper research",
+      "last_updated": "2026-12-07T05:00:00Z",
+      "score": 5.94,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "title": "From RAGs to rich responses. Enhancing LLM reliability through retrieval-augmented generation",
+          "url": "https://arxiv.org/abs/2612.07324"
+        }
+      ],
+      "what_happened": "The paper tests a retrieval‑augmented generation (RAG) pipeline that combines a large language model with vector‑based retrieval from a corpus of the German newspaper DER SPIEGEL. Results indicate that RAG reduces hallucinations compared with a standalone LLM, but the quality of the generated answers varies. The authors argue that the usefulness of RAG depends on domain expertise, parameter optimisation, and transparent documentation of the pipeline.",
+      "why_it_matters": "If RAG can reliably curb hallucinations, it makes LLMs more trustworthy for historical and scholarly work, where factual accuracy is critical. However, the variable quality and dependence on expert tuning mean that adopting RAG requires careful validation and clear reporting, highlighting a shift toward more controlled, evidence‑backed AI outputs."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.85,
+      "developer_impact": "Developers may need to integrate concept‑inference modules and composition mechanisms into their models, potentially altering training pipelines and requiring new data annotation for concepts. COIN could inform the design of few‑shot learning frameworks used in robotics, automation, or interactive AI services.",
+      "event_id": "evt_81f962d489a85a97",
+      "first_seen": "2026-12-07T05:00:00Z",
+      "headline": "COIN introduces compositional concept inference for few-shot task learning",
+      "last_updated": "2026-12-07T05:00:00Z",
+      "score": 5.84,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-lg",
+          "title": "Few-shot Task Learning via Compositional Concept Inference",
+          "url": "https://arxiv.org/abs/2612.06459"
+        }
+      ],
+      "what_happened": "The paper presents COIN, a method that tackles few‑shot task learning by first inferring familiar concepts—such as goals, spatial relations, and constraints—from a small set of contextual demonstrations, and then composing these concepts to solve new tasks. It contrasts this with behavior‑cloning approaches that merely imitate demonstrations without extracting underlying concepts.",
+      "why_it_matters": "By explicitly modeling and recombining task concepts, COIN aims to achieve more robust generalization to novel tasks from limited data, addressing a key limitation of existing imitation‑learning methods. This could improve the efficiency and adaptability of AI systems that need to learn new behaviors quickly."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.75,
+      "developer_impact": "Developers can integrate the adaptive JEV cascade into LLM judging pipelines to obtain guaranteed error bounds without extra calibration steps, requiring changes to how confidence scores are harvested and used in a cascading decision process.",
+      "event_id": "evt_bad628424a3e23a2",
+      "first_seen": "2026-12-07T05:00:00Z",
+      "headline": "Adaptive JEV Cascades Provide Error-Controlled Online LLM Judging Without Calibration Data",
+      "last_updated": "2026-12-07T05:00:00Z",
+      "score": 5.79,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+          "url": "https://arxiv.org/abs/2612.06384"
+        }
+      ],
+      "what_happened": "A new arXiv paper proposes an adaptive JEV cascade method that explicitly controls error rates for large language model (LLM) judges operating online. It builds on prior selective judging approaches that need pre‑deployment calibration data and on JEV‑based cascades that use native confidence scores but lack formal error guarantees. The adaptive cascade leverages those confidence scores to achieve statistical error control without requiring offline calibration.",
+      "why_it_matters": "Explicit error control makes LLM judging more reliable in real‑time applications, reducing the risk of incorrect judgments when calibration data are unavailable. This improves safety and trustworthiness of systems that depend on LLMs for evaluation, ranking, or moderation tasks."
+    }
+  ]
+}
