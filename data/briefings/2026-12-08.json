@@ -1,0 +1,118 @@
+{
+  "covers_since": "2026-12-07T13:00:56.321751Z",
+  "day": "2026-12-08",
+  "generated_at": "2026-12-08T13:03:48.830602Z",
+  "stats": {
+    "articles": 523,
+    "duplicates_removed": 0,
+    "events": 126,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 28,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 172.5
+  },
+  "stories": [
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.87,
+      "developer_impact": "Developers can integrate SRLA to build applications that primarily run on cheap local models and call external LLM APIs only for uncertain cases, lowering compute costs and potentially simplifying deployment pipelines.",
+      "event_id": "evt_0c921b4091074ded",
+      "first_seen": "2026-12-08T05:00:00Z",
+      "headline": "SRLA framework lets small language models request LLM feedback to cut inference costs",
+      "last_updated": "2026-12-08T05:00:00Z",
+      "score": 6.19,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
+          "url": "https://arxiv.org/abs/2612.08353"
+        }
+      ],
+      "what_happened": "The paper introduces SRLA, a collaborative reasoning framework where a small language model (SLM) performs primary reasoning and selectively queries a larger LLM for feedback when its reasoning is likely to be incorrect, aiming to balance cost and accuracy.",
+      "why_it_matters": "By using an inexpensive SLM for most steps and only invoking a costly LLM when needed, SRLA reduces overall inference expenses while preserving the high performance of frontier models, addressing the cost‑accuracy trade‑off in reasoning‑intensive tasks."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.73,
+      "developer_impact": "Developers may eventually gain access to tooling that reduces inference latency and cost, though the startup has not released a product yet. The need for high‑end chips means immediate adoption may be limited to organizations that can afford such hardware.",
+      "event_id": "evt_fc5913f7f1cd927b",
+      "first_seen": "2026-12-08T11:00:00Z",
+      "headline": "Inco AI raises $45M to use AI agents for faster, cheaper inference",
+      "last_updated": "2026-12-08T11:00:00Z",
+      "score": 5.842,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+        }
+      ],
+      "what_happened": "Inco AI, a six‑month‑old startup, announced a $45 million funding round and described its core technology: AI agents that orchestrate other AI models to run inference more quickly and at lower cost. The approach relies on expensive hardware chips, and the company’s research is publicly available.",
+      "why_it_matters": "If the agents can reliably speed up inference, AI services could lower compute expenses and improve latency, which is valuable for large‑scale deployments and cost‑sensitive applications. The open‑research model may accelerate community innovation but also raises competitive pressure on hardware costs."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.71,
+      "developer_impact": "Developers of recruitment platforms may need to integrate on‑device LLM inference, RAG pipelines, and agentic control loops, shifting compute from cloud to edge devices and handling model updates locally.",
+      "event_id": "evt_2eb57b1e6804dad7",
+      "first_seen": "2026-12-08T05:00:00Z",
+      "headline": "EdgeTal introduces on-device agentic RAG to enable privacy‑preserving candidate matching",
+      "last_updated": "2026-12-08T05:00:00Z",
+      "score": 5.64,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+          "url": "https://arxiv.org/abs/2612.08013"
+        }
+      ],
+      "what_happened": "The paper presents EdgeTal, a system that runs agentic retrieval‑augmented generation (RAG) entirely on a user’s device to screen resumes. It replaces cloud‑based large language models, which expose personally identifiable information, with on‑device semantic reasoning that can match candidates by conceptual fit rather than simple keyword search.",
+      "why_it_matters": "By keeping resume data local, EdgeTal mitigates GDPR and CCPA compliance risks and reduces reliance on third‑party servers. It also brings richer semantic matching to mobile recruitment tools, potentially improving hiring quality while preserving privacy."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.78,
+      "developer_impact": "Backend and AI engineers can apply DAPC to existing transformer models to cut memory and latency for long‑context tasks, without modifying model weights or retraining, simplifying integration into inference pipelines.",
+      "event_id": "evt_3a9aaf2c33badab2",
+      "first_seen": "2026-12-08T05:00:00Z",
+      "headline": "DAPC introduces debiased attention for efficient, training‑free prompt compression in long‑context LLM inference",
+      "last_updated": "2026-12-08T05:00:00Z",
+      "score": 5.64,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "title": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
+          "url": "https://arxiv.org/abs/2612.08622"
+        }
+      ],
+      "what_happened": "Researchers present DAPC, a method that improves attention‑based prompt compression by correcting bias in attention scores, which previously assumed token importance directly. They identify two failure modes where attention scores are biased and propose a debiasing technique to retain the most relevant tokens, reducing latency and memory usage for long‑context transformer inference.",
+      "why_it_matters": "By addressing attention bias, DAPC makes long‑context inference more efficient without additional training, potentially lowering compute costs and enabling larger context windows in production LLM deployments."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.4,
+      "event_id": "evt_20c6adaf0b3a8739",
+      "first_seen": "2026-12-08T01:32:55Z",
+      "headline": "Zero-day remote code execution vulnerability discovered in Zoom's custom video codec",
+      "last_updated": "2026-12-08T01:32:55Z",
+      "score": 5.453,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Finding a zero-day RCE in Zoom's custom video codec",
+          "url": "https://mrbruh.com/zoom/"
+        }
+      ],
+      "what_happened": "Researchers identified a previously unknown remote code execution (RCE) flaw in Zoom's proprietary video codec, allowing attackers to execute arbitrary code on affected systems.",
+      "why_it_matters": "The vulnerability could let malicious actors compromise devices during Zoom video calls, posing security risks for individual users and organizations that rely on the platform for communication."
+    }
+  ]
+}
