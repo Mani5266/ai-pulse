@@ -1,0 +1,118 @@
+{
+  "covers_since": "2026-12-08T14:35:52.269066Z",
+  "day": "2026-12-09",
+  "generated_at": "2026-12-09T14:38:09.153476Z",
+  "stats": {
+    "articles": 523,
+    "duplicates_removed": 0,
+    "events": 133,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 25,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 136.9
+  },
+  "stories": [
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Developers can build and deploy custom Minis for specific workflows, leveraging the Gemini platform’s cloud infrastructure and integration points with Workspace and Slack. This may involve using provided APIs or configuration tools to define agent behavior for team use cases.",
+      "event_id": "evt_af38edce778b2ceb",
+      "first_seen": "2026-12-09T14:30:00Z",
+      "headline": "Google begins global rollout of Gemini AI agent for Workspace and Slack, adds custom Minis",
+      "last_updated": "2026-12-09T14:30:00Z",
+      "score": 6.092,
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        }
+      ],
+      "what_happened": "Google is globally rolling out its Gemini AI agent, a work‑focused assistant that can perform tasks inside Google Workspace applications and connected services such as Slack. The rollout also includes the ability for users to create specialized \"Minis\"—smaller AI agents tailored for individual or team use. The Gemini agent runs in the cloud.",
+      "why_it_matters": "The cloud‑hosted Gemini agent can automate routine tasks across core productivity tools, potentially reducing manual effort for knowledge workers. The Minis feature lets organizations build custom, task‑specific agents without needing to develop full AI models, accelerating automation adoption within teams."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Developers can use Mortgage-Bench to benchmark and improve their mortgage processing agents, needing to implement evidence collection, citation, conflict reconciliation, risk flagging, and readiness assessment across varied loan types and difficulty levels, with clear performance metrics provided by the synthetic cases.",
+      "event_id": "evt_3aa01960301245b2",
+      "first_seen": "2026-12-09T05:00:00Z",
+      "headline": "Mortgage-Bench introduced as synthetic benchmark for end-to-end mortgage loan processing agents",
+      "last_updated": "2026-12-09T05:00:00Z",
+      "score": 5.94,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+          "url": "https://arxiv.org/abs/2612.11965"
+        }
+      ],
+      "what_happened": "A new benchmark named Mortgage-Bench was announced on arXiv (paper 2612.11965v1). It consists of 150 synthetic mortgage loan cases covering FHA, VA, USDA, jumbo, and DSCR loans, each provided at three difficulty levels. The benchmark requires an agent to complete and cite an application, reconcile conflicting evidence, flag risks, and assess loan readiness, targeting evaluation of the full mortgage processing workflow rather than isolated extraction or question answering tasks.",
+      "why_it_matters": "The benchmark offers a standardized, end-to-end test of AI agents on the complex mortgage loan workflow, exposing limitations of current evaluations that focus only on isolated steps. It encourages development of agents that can handle document gathering, conflict resolution, rule application, and justification, which are critical for real-world loan processing automation."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.73,
+      "developer_impact": "IMPACT offers a concrete benchmark and analysis tool for developers to test model swaps in their agents, informing cost-quality trade-offs and guiding implementation of smaller models in production pipelines.",
+      "event_id": "evt_ad5fe0c3d9b74269",
+      "first_seen": "2026-12-09T05:00:00Z",
+      "headline": "IMPACT framework evaluates effects of single-model substitution in stateful LLM agents",
+      "last_updated": "2026-12-09T05:00:00Z",
+      "score": 5.94,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+          "url": "https://arxiv.org/abs/2612.11747"
+        }
+      ],
+      "what_happened": "Researchers introduced IMPACT, a workload and measurement methodology that quantifies how replacing an individual language-model call with a smaller model influences the rest of a stateful LLM agent’s workflow, accounting for downstream state changes, observations, and computation.",
+      "why_it_matters": "Understanding the propagated impact of model substitution lets engineers reduce inference cost without unintentionally degrading overall agent performance, supporting more efficient and reliable deployment of LLM-driven systems."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.85,
+      "developer_impact": "Developers can use BRIDGE to train and benchmark bias‑detection models on a broader range of text styles, potentially requiring adjustments to preprocessing and model fine‑tuning to handle formal language structures.",
+      "event_id": "evt_b8535d5322e60968",
+      "first_seen": "2026-12-09T05:00:00Z",
+      "headline": "BRIDGE dataset released for evaluating LLM bias detection across formal and informal text registers",
+      "last_updated": "2026-12-09T05:00:00Z",
+      "score": 5.74,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "title": "BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias Detection",
+          "url": "https://arxiv.org/abs/2612.12091"
+        }
+      ],
+      "what_happened": "The authors introduced BRIDGE, a bias register‑integrated dataset designed to evaluate large language model (LLM) bias detection on both formal (legal, policy‑oriented) and informal (crowd‑sourced, social‑media) text. It addresses the structural mismatch of existing benchmarks that focus mainly on informal registers by providing examples from institutional settings.",
+      "why_it_matters": "Evaluating LLM bias detection on formal registers aligns benchmarks with real‑world deployment contexts, helping ensure that models can reliably flag discriminatory language in legal and policy documents rather than only in casual text."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.3,
+      "event_id": "evt_4816f202c85eefc0",
+      "first_seen": "2026-12-08T20:06:21Z",
+      "headline": "Hugging Face releases SPECTER3 embeddings for scientific search and patent retrieval",
+      "last_updated": "2026-12-08T20:06:21Z",
+      "score": 5.418,
+      "sources": [
+        {
+          "source_id": "huggingface-blog",
+          "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3"
+        }
+      ],
+      "what_happened": "Hugging Face announced a new model called SPECTER3, described as embeddings for scientific search and patent retrieval.",
+      "why_it_matters": "The model is intended to improve search capabilities in scientific literature and patent databases by using embedding techniques."
+    }
+  ]
+}
