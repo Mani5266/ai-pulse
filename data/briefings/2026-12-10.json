@@ -1,0 +1,119 @@
+{
+  "covers_since": "2026-12-09T16:40:51.323686Z",
+  "day": "2026-12-10",
+  "generated_at": "2026-12-10T16:43:11.954903Z",
+  "stats": {
+    "articles": 513,
+    "duplicates_removed": 0,
+    "events": 125,
+    "events_shortlisted": 20,
+    "feeds_failed": 3,
+    "feeds_ok": 22,
+    "model_calls": 25,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 140.6
+  },
+  "stories": [
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.73,
+      "developer_impact": "Developers may need to modify inference pipelines to incorporate a two‑stage speculative decoding flow, deploy a small draft model on edge nodes, and handle coordination with a cloud‑hosted verifier model. This changes deployment architecture but does not require new programming languages or APIs.",
+      "event_id": "evt_93749ea5f98c582d",
+      "first_seen": "2026-12-10T05:00:00Z",
+      "headline": "ELIAS introduces adaptive speculative decoding for efficient edge‑cloud LLM inference",
+      "last_updated": "2026-12-10T05:00:00Z",
+      "score": 6.69,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+          "url": "https://arxiv.org/abs/2612.13901"
+        }
+      ],
+      "what_happened": "The paper presents ELIAS, a system that repositions speculative decoding across the edge‑cloud continuum. It uses a lightweight draft LLM running on edge devices to generate candidate tokens, which are then verified by a larger model in the cloud, aiming to keep response quality while reducing compute and latency on the edge.",
+      "why_it_matters": "By offloading the cheap draft generation to edge hardware and only invoking the expensive full model when needed, ELIAS can lower bandwidth usage, cut inference latency, and reduce cloud compute costs for mobile and IoT applications that rely on large language models."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Use a single Bedrock AgentCore payments endpoint to integrate Stripe, PayPal, and Amazon Pay, handle hosted approval UI and mandates, and access observability metrics—no separate SDKs required.",
+      "event_id": "evt_165bd755a4e2d7c9",
+      "first_seen": "2026-12-09T17:59:42Z",
+      "headline": "Amazon Bedrock adds AgentCore payments API for in-conversation checkout",
+      "last_updated": "2026-12-09T17:59:42Z",
+      "score": 6.09,
+      "sources": [
+        {
+          "source_id": "aws-machine-learning",
+          "title": "Enable safe agentic payments through your agent with AgentCore payments",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
+        }
+      ],
+      "what_happened": "Amazon Bedrock’s AgentCore now includes a payments API that lets shopping agents process transactions via Stripe, PayPal, and Amazon Pay in a single call. The API provides hosted buyer approval UI, signed payment mandates, and built-in observability, enabling the agent to complete a purchase within the same conversation.",
+      "why_it_matters": "Developers can add checkout to conversational agents without building separate integrations for each provider, reducing development effort and improving security and monitoring. It streamlines the user experience by keeping payment steps inside the chat flow."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.73,
+      "developer_impact": "Implementing FCI requires adding CRP‑based context storage per module, computing joint posteriors to detect changes, and gating mechanisms to lock/unlock modules, influencing architecture and training pipelines for modular AI systems.",
+      "event_id": "evt_1554b8ab79858e7f",
+      "first_seen": "2026-12-10T05:00:00Z",
+      "headline": "Factored Contextual Inference Locks Accurate Modules While Unlocking Changed Ones in Adaptive Agents",
+      "last_updated": "2026-12-10T05:00:00Z",
+      "score": 5.94,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Locking and Unlocking Modules: Contextual Inference From Motor Learning for Adaptive Agents",
+          "url": "https://arxiv.org/abs/2612.14069"
+        }
+      ],
+      "what_happened": "The paper introduces Factored Contextual Inference (FCI), a method where each module of an adaptive agent (e.g., perception, dynamics, control) maintains a sticky Chinese‑restaurant‑process context memory. Accurate modules are kept \"locked\" in a protected base, while a joint posterior identifies modules that have changed and \"unlocks\" them for adaptation, allowing error credit assignment without overwriting correct models.",
+      "why_it_matters": "FCI aims to prevent catastrophic forgetting in modular agents by separating stable knowledge from parts that need updating, improving continual learning and robustness when errors arise from shared sources across modules."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.8,
+      "developer_impact": "Developers can replace larger LLMs with the smaller FineSum model for issue summarization and knowledge‑base retrieval, lowering compute costs and simplifying deployment while maintaining a consistent summary format; integration may require adopting the provided distillation pipeline or using the released model checkpoint.",
+      "event_id": "evt_8a65fd7ee0c783bf",
+      "first_seen": "2026-12-10T05:00:00Z",
+      "headline": "FineSum introduces an 8B-parameter distilled LLM for summarizing enterprise support logs",
+      "last_updated": "2026-12-10T05:00:00Z",
+      "score": 5.94,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+          "url": "https://arxiv.org/abs/2612.13750"
+        }
+      ],
+      "what_happened": "Researchers released FineSum, an 8‑billion‑parameter language model trained by distilling a LLaMA‑3.3‑70B‑Instruct teacher. The distillation uses teacher‑generated one‑sentence summaries, eliminating the need for human‑written training data, and enforces a strict one‑sentence output contract for each summary of noisy, multi‑author technical support logs.",
+      "why_it_matters": "By producing concise, consistent summaries from verbose support logs, FineSum aims to improve the signal quality for downstream retrieval and triage systems, potentially speeding issue resolution and reducing reliance on large, costly models in enterprise environments."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Developers building AI agents may need to consider RCS as a deployment channel and work with Google Messages APIs for similar integrations, but no direct changes to existing backend code are required for using Instinct's service.",
+      "event_id": "evt_944250dbde8e6032",
+      "first_seen": "2026-12-10T16:39:55Z",
+      "headline": "Instinct AI agent now accessible via Google Messages RCS",
+      "last_updated": "2026-12-10T16:39:55Z",
+      "score": 5.393,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "Instinct brings its AI agent to Google Messages with RCS support",
+          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+        }
+      ],
+      "what_happened": "Instinct has integrated its AI assistant into Google Messages using Rich Communication Services (RCS), allowing users to interact with the agent through the native messaging app without downloading a separate application.",
+      "why_it_matters": "The integration leverages the widespread Google Messages platform and RCS protocol, lowering friction for user adoption and expanding the assistant's reach by using an existing messaging channel rather than requiring a dedicated app."
+    }
+  ]
+}
