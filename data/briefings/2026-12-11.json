@@ -1,0 +1,111 @@
+{
+  "covers_since": "2026-12-10T16:40:51.323686Z",
+  "day": "2026-12-11",
+  "generated_at": "2026-12-11T00:52:26.110915Z",
+  "stats": {
+    "articles": 523,
+    "duplicates_removed": 0,
+    "events": 32,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 25,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 131.5
+  },
+  "stories": [
+    {
+      "category": "security",
+      "claims": [],
+      "confidence": 0.9,
+      "event_id": "evt_2eff0a45181ecbdf",
+      "first_seen": "2026-12-10T21:02:53Z",
+      "headline": "Critical Windows vulnerability exploited at scale, thousands hit by NemesIIS attacks",
+      "last_updated": "2026-12-10T21:02:53Z",
+      "score": 6.018,
+      "sources": [
+        {
+          "source_id": "ars-technica",
+          "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+          "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/"
+        }
+      ],
+      "what_happened": "A critical Windows vulnerability, referred to as NemesIIS, is being mass‑exploited. Thousands of organizations have already been affected by these exploits.",
+      "why_it_matters": "The widespread exploitation puts many enterprises at risk of compromise, data loss, and service disruption, highlighting an urgent security threat."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.8,
+      "developer_impact": "Developers can direct AI agents within Omniverse to handle routine simulation setup tasks, freeing them to focus on higher‑level logic and analysis, and may need to learn new APIs for AI‑agent control.",
+      "event_id": "evt_79428cf43613e413",
+      "first_seen": "2026-12-10T17:00:35Z",
+      "headline": "NVIDIA integrates frontier AI agents into Omniverse to streamline simulation development",
+      "last_updated": "2026-12-10T17:00:35Z",
+      "score": 5.798,
+      "sources": [
+        {
+          "source_id": "nvidia",
+          "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+          "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/"
+        }
+      ],
+      "what_happened": "Developers are combining frontier AI models with NVIDIA Omniverse libraries to automate parts of the simulation creation process, including asset assembly, physics and rendering integration, and scene validation, enabling applications that explore scenarios, investigate failures, and improve designs.",
+      "why_it_matters": "The AI‑assisted workflow reduces manual effort and speeds up the build‑test cycle for complex simulations, potentially lowering development costs and allowing faster iteration on design and safety analyses."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.3,
+      "developer_impact": "Developers integrating GraphRAG need to consider prompt injection defenses, such as input sanitization, stricter interface validation, or monitoring of retrieved content for malicious patterns.",
+      "event_id": "evt_b16880349228e556",
+      "first_seen": "2026-12-10T05:00:00Z",
+      "headline": "BadCarrier paper shows prompt injection attacks on GraphRAG retrieval interfaces",
+      "last_updated": "2026-12-10T05:00:00Z",
+      "score": 5.79,
+      "sources": [],
+      "what_happened": "A new research work titled \"BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection\" demonstrates that GraphRAG's retrieval component can be manipulated to inject malicious prompts, compromising the intended behavior of downstream language model generation.",
+      "why_it_matters": "If GraphRAG retrieval interfaces are vulnerable, attackers could alter AI outputs, leading to misinformation, data leakage, or unintended actions in systems that rely on GraphRAG for knowledge grounding."
+    },
+    {
+      "category": "security",
+      "claims": [],
+      "confidence": 0.3,
+      "event_id": "evt_09527622a9832279",
+      "first_seen": "2026-12-10T20:13:06Z",
+      "headline": "GitLab deploys prompt injection to all instances",
+      "last_updated": "2026-12-10T20:13:06Z",
+      "score": 5.558,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "GitLab pushes a prompt injection to every instance",
+          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+        }
+      ],
+      "what_happened": "According to the cited Hacker News post, GitLab has pushed a prompt injection to every instance of its platform.",
+      "why_it_matters": "The document provides no details on the purpose, effect, or security implications of the injection, so the broader significance cannot be determined from the available information."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Backend and AI engineers can implement a Go‑based service that joins an IVS stage, streams audio via WebRTC, and calls Bedrock to use Nova 2.5 Sonic, requiring familiarity with IVS Real‑Time Streaming, Bedrock APIs, and Nova model deployment.",
+      "event_id": "evt_3baa282a83f6b37a",
+      "first_seen": "2026-12-10T21:29:28Z",
+      "headline": "Amazon adds WebRTC‑based conversational voice agents using IVS and Nova 2.5 Sonic",
+      "last_updated": "2026-12-10T21:29:28Z",
+      "score": 5.49,
+      "sources": [
+        {
+          "source_id": "aws-machine-learning",
+          "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/"
+        }
+      ],
+      "what_happened": "Amazon released guidance showing how to build a conversational voice agent on WebRTC using Amazon IVS Real‑Time Streaming, Amazon Nova 2.5 Sonic, and Amazon Bedrock. A headless Linux Go service joins an IVS stage, receives browser audio via WebRTC, and connects to Nova 2.5 Sonic through Bedrock to deliver low‑latency, real‑time conversations.",
+      "why_it_matters": "The approach lets developers create low‑latency, real‑time voice agents with familiar WebRTC infrastructure and AWS AI services, simplifying integration of conversational AI into web applications and potentially reducing latency versus traditional server‑centric pipelines."
+    }
+  ]
+}
