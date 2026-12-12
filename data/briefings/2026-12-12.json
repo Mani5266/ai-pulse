@@ -1,0 +1,205 @@
+{
+  "covers_since": "2026-12-11T00:57:26.160165Z",
+  "day": "2026-12-12",
+  "generated_at": "2026-12-12T01:00:06.987182Z",
+  "stats": {
+    "articles": 523,
+    "duplicates_removed": 1,
+    "events": 110,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 27,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 160.8
+  },
+  "stories": [
+    {
+      "category": "model_release",
+      "claims": [
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "openai"
+          ],
+          "text": "OpenAI is introducing GPT-6.3 Astra."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "openai"
+          ],
+          "text": "GPT-6.3 Astra is a new flagship model."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "simon-willison"
+          ],
+          "text": "GPT-6.3 Astra scores higher than Gemini 4 Neon on Terminal-Bench 4.1."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "simon-willison"
+          ],
+          "text": "GPT-6.3 Astra scores higher than Claude Fable 5.2 on Terminal-Bench 4.1."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "simon-willison"
+          ],
+          "text": "GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs about 4,000 extra output tokens per task."
+        }
+      ],
+      "confidence": 0.78,
+      "developer_impact": "Developers can switch to GPT‑6.3 Astra to gain improved accuracy and reduced cost per task, though they should account for a modest increase in output token usage when evaluating performance trade‑offs.",
+      "event_id": "evt_c530ccf1893932c2",
+      "first_seen": "2026-12-11T19:00:00Z",
+      "headline": "OpenAI releases GPT-6.3 Astra, a new flagship model",
+      "last_updated": "2026-12-11T22:30:41Z",
+      "score": 6.021,
+      "sources": [
+        {
+          "source_id": "openai",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "source_id": "simon-willison",
+          "title": "GPT-6.3 Astra",
+          "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+        }
+      ],
+      "what_happened": "OpenAI announced GPT‑6.3 Astra as its latest flagship model. An independent write‑up notes that on Terminal‑Bench 4.1 the model scores higher than Gemini 4 Neon and Claude Fable 5.2, while costing roughly one‑tenth as much per task. The same source says GPT‑6.3 Astra improves by 2 points over GPT‑6.2 Astra for an extra ~4 k output tokens per task.",
+      "why_it_matters": "Higher benchmark scores and lower per‑task cost suggest that backend and AI workloads could achieve better results with less compute spend, giving developers a more efficient option compared to competing models."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.7,
+      "event_id": "evt_7ca95df875c0ffa1",
+      "first_seen": "2026-12-11T14:59:34Z",
+      "headline": "Google DeepMind launches CANOS-PST and CANOS-Switch to cut grid congestion in milliseconds",
+      "last_updated": "2026-12-11T14:59:34Z",
+      "score": 5.67,
+      "sources": [
+        {
+          "source_id": "google-deepmind",
+          "title": "Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        }
+      ],
+      "what_happened": "Google DeepMind announced two tools, CANOS-PST and CANOS-Switch, that allow grid operators to relieve power‑grid congestion within milliseconds.",
+      "why_it_matters": "Fast congestion relief can improve grid reliability, reduce the risk of outages, and make electricity distribution more efficient."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.75,
+      "developer_impact": "Developers building MAD pipelines may need to replace simple majority‑vote aggregation with the proposed evidential weighting scheme, requiring changes to how agent outputs are combined and possibly new libraries or APIs for evidential reasoning.",
+      "event_id": "evt_b6d64a5c4d904132",
+      "first_seen": "2026-12-11T05:00:00Z",
+      "headline": "Evidential aggregation proposed to fix majority‑incorrect failures in multi‑agent LLM debate",
+      "last_updated": "2026-12-11T05:00:00Z",
+      "score": 5.59,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+          "url": "https://arxiv.org/abs/2612.15896"
+        }
+      ],
+      "what_happened": "The paper introduces an evidential aggregation technique for multi‑agent debate (MAD) systems that replaces the common heuristic of assuming majority agreement equals correctness. It targets scenarios where most agents initially support a wrong answer, which can suppress minority reasoning and cause premature convergence to incorrect conclusions.",
+      "why_it_matters": "By handling epistemic uncertainty more robustly, the method aims to prevent debate collapse, improving the reliability and accuracy of reasoning outputs from large language models that use multi‑agent debate frameworks."
+    },
+    {
+      "category": "research",
+      "claims": [
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-lg"
+          ],
+          "text": "Distilled language models using fewer than two bits per weight retain most of their knowledge but lose long-chain reasoning."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-lg"
+          ],
+          "text": "A 1.30 GB ternary Qwen3.5‑4B model retains 86% of the bf16 core score but only 29% of its AIME score."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-lg"
+          ],
+          "text": "Adding looping layers increases computation without increasing the number of bits per weight."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-lg"
+          ],
+          "text": "Strong looped models are pretrained as loops from scratch."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "arxiv-cs-lg"
+          ],
+          "text": "LoopBit converts a dense checkpoint into a low‑bit looped model by distillation, without requiring looped pretraining."
+        }
+      ],
+      "confidence": 0.85,
+      "developer_impact": "Developers can apply LoopBit to existing dense checkpoints to obtain low‑bit looped versions without retraining from scratch, simplifying deployment of smaller, faster LLMs on edge or cost‑sensitive servers.",
+      "event_id": "evt_4c334a4778b43467",
+      "first_seen": "2026-12-07T05:00:00Z",
+      "headline": "LoopBit converts dense LLM checkpoints into low‑bit looped models via distillation",
+      "last_updated": "2026-12-11T05:00:00Z",
+      "score": 5.48,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-lg",
+          "title": "LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine",
+          "url": "https://arxiv.org/abs/2612.15928"
+        }
+      ],
+      "what_happened": "The paper introduces LoopBit, a method that takes a pretrained dense language model checkpoint and distills it into a low‑bit (below two bits per weight) looped model. Looping layers adds computation without increasing bit‑width, and LoopBit performs this conversion without requiring the model to be pretrained as a looped architecture.",
+      "why_it_matters": "Low‑bit models dramatically reduce memory and storage requirements, but typically lose long‑chain reasoning ability. By adding loops, LoopBit retains most of the original model's core performance (e.g., a ternary Qwen3.5‑4B keeps 86% of its bf16 core score) while keeping the model size small, enabling more efficient inference on constrained hardware."
+    },
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Developers can start using Claude Managed Agents via Amazon Bedrock, configure IAM roles for model calls, set up controlled tool environments, and connect to private resources through AgentCore Gateway. Adoption may require updating IAM policies and following the provided walkthrough to integrate agents into their applications.",
+      "event_id": "evt_e27a1dbbe2b6f08a",
+      "first_seen": "2026-12-11T16:12:47Z",
+      "headline": "Claude Managed Agents for Amazon Bedrock enters preview",
+      "last_updated": "2026-12-11T16:12:47Z",
+      "score": 5.44,
+      "sources": [
+        {
+          "source_id": "aws-machine-learning",
+          "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+        }
+      ],
+      "what_happened": "Anthropic announced that Claude Managed Agents for Amazon Bedrock is now in preview. The service runs as an AWS-managed agent loop where model calls execute under an IAM role in the customer's account, tools run in an environment the customer controls, and private systems are accessed through an AgentCore Gateway. The announcement includes an explanation of the architecture and a walkthrough for building a first agent.",
+      "why_it_matters": "The preview gives backend and AI engineers a managed way to run Claude agents within AWS, handling authentication, execution environment, and private system access without building custom infrastructure. This can speed up integration of LLM‑driven agents into existing services and simplify security and operational management."
+    }
+  ]
+}
