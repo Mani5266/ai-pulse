@@ -1,0 +1,119 @@
+{
+  "covers_since": "2026-12-12T15:48:51.188972Z",
+  "day": "2026-12-13",
+  "generated_at": "2026-12-13T15:51:01.345129Z",
+  "stats": {
+    "articles": 448,
+    "duplicates_removed": 0,
+    "events": 17,
+    "events_shortlisted": 17,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 22,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 130.2
+  },
+  "stories": [
+    {
+      "category": "product",
+      "claims": [],
+      "confidence": 0.6,
+      "developer_impact": "Developers using Home Assistant should upgrade to version 2026.12.2 to apply the security fix.",
+      "event_id": "evt_885ad815d7ad0fea",
+      "first_seen": "2026-12-12T17:04:55Z",
+      "headline": "Critical security update released for Home Assistant 2026.12.2",
+      "last_updated": "2026-12-12T17:04:55Z",
+      "score": 5.143,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Critical security update in Home Assistant 2026.12.2",
+          "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+        }
+      ],
+      "what_happened": "Home Assistant version 2026.12.2 includes a critical security update, as announced on Hacker News.",
+      "why_it_matters": "The update addresses a security vulnerability that could be exploited in Home Assistant deployments, making timely patching important for system integrity."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.6,
+      "developer_impact": "Developers and vendors using the MediaTek driver must apply patches or updates and may need to audit their Wi‑Fi implementations for the disclosed issues.",
+      "event_id": "evt_162a3d80c732a39c",
+      "first_seen": "2026-12-12T17:42:47Z",
+      "headline": "MediaTek AP driver contains WPA2/WPA3 auth bypass, SAE key recovery, and pre‑auth DoS flaws",
+      "last_updated": "2026-12-12T17:42:47Z",
+      "score": 4.902,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+        }
+      ],
+      "what_happened": "A security advisory reports that the MediaTek access‑point driver has multiple vulnerabilities, including authentication bypass for WPA2 and WPA3, recovery of SAE keys, and a denial‑of‑service condition during pre‑authentication.",
+      "why_it_matters": "These flaws could let attackers join protected Wi‑Fi networks without credentials, decrypt traffic, or disrupt service, affecting devices that rely on MediaTek AP hardware or firmware."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.4,
+      "developer_impact": "Developers may need to adopt the project's tooling or compiler extensions to get compile‑time memory safety checks, which could change build workflows or require code annotations.",
+      "event_id": "evt_15fe50c743be82b5",
+      "first_seen": "2026-12-13T05:21:47Z",
+      "headline": "New project claims compile-time memory safety for C and C++",
+      "last_updated": "2026-12-13T05:21:47Z",
+      "score": 4.803,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Memory safe C and C++, checked at compile time",
+          "url": "https://safe-c-project.github.io/"
+        }
+      ],
+      "what_happened": "A project titled \"Memory safe C and C++, checked at compile time\" was announced, indicating it aims to provide memory safety guarantees for C and C++ code through compile‑time checks.",
+      "why_it_matters": "If the approach works, memory errors could be detected before runtime, potentially reducing bugs and security issues in C/C++ applications."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.4,
+      "developer_impact": "Developers do not need to change their PWA code, but may benefit from higher install rates due to the streamlined installation flow.",
+      "event_id": "evt_7fce61871e617b27",
+      "first_seen": "2026-12-13T00:21:40Z",
+      "headline": "Microsoft Edge simplifies Progressive Web App installation",
+      "last_updated": "2026-12-13T00:21:40Z",
+      "score": 4.202,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Installing PWA just became way easier",
+          "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+        }
+      ],
+      "what_happened": "Microsoft Edge announced updates that make discovering and installing Progressive Web Apps (PWAs) easier, as reported by a blog post titled “Installing PWA just became way easier.”",
+      "why_it_matters": "Lowering the friction to install PWAs could increase user adoption of web‑based apps, expanding the reach of web technologies beyond traditional browsers."
+    },
+    {
+      "category": "developer_tools",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Developers can install the plugin (e.g., via pip) and immediately support Bluesky login without setting up OAuth credentials. This simplifies deployment and reduces configuration overhead, and the new permissions features may require developers to adjust access rules in their databases.",
+      "event_id": "evt_115ec7a0cef8ca4e",
+      "first_seen": "2026-12-12T23:54:53Z",
+      "headline": "Datasette adds \"Sign in with Bluesky\" plugin without OAuth setup",
+      "last_updated": "2026-12-12T23:54:53Z",
+      "score": 4.098,
+      "sources": [
+        {
+          "source_id": "simon-willison",
+          "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+          "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"
+        }
+      ],
+      "what_happened": "A new plugin called datasette-auth-atproto was released for the Datasette platform. It enables users to authenticate with Bluesky or any AT Protocol identity directly, and it works out‑of‑the‑box without requiring prior configuration of an OAuth provider.",
+      "why_it_matters": "The plugin lowers the barrier to adding social login to Datasette instances, allowing developers to leverage the growing Bluesky/AT Protocol ecosystem quickly. It also introduces a permissions model for finer‑grained access control, potentially broadening Datasette’s adoption in projects that need simple, decentralized authentication."
+    }
+  ]
+}
