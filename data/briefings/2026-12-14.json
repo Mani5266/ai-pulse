@@ -1,0 +1,118 @@
+{
+  "covers_since": "2026-12-13T17:08:21.113336Z",
+  "day": "2026-12-14",
+  "generated_at": "2026-12-14T17:10:39.051885Z",
+  "stats": {
+    "articles": 518,
+    "duplicates_removed": 0,
+    "events": 91,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 26,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 138.0
+  },
+  "stories": [
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.72,
+      "developer_impact": "The work suggests a new pipeline that integrates LLMs with chemical probing data, which developers of bioinformatics and computational biology tools may adopt or extend to automate RNA structure prediction in their workflows.",
+      "event_id": "evt_a33fa7ccbe49cb66",
+      "first_seen": "2026-12-14T05:00:00Z",
+      "headline": "LLM‑guided search converts 2D chemical probing data into accurate 3D RNA structures",
+      "last_updated": "2026-12-14T05:00:00Z",
+      "score": 6.39,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
+          "url": "https://arxiv.org/abs/2612.17689"
+        }
+      ],
+      "what_happened": "Researchers introduced an autonomous system that uses large language models to direct a search process, translating 2‑dimensional chemical probing measurements into three‑dimensional RNA tertiary ensembles. The approach is presented as a way to overcome the scarcity of experimentally determined RNA structures in the Protein Data Bank, which holds far fewer RNA entries than protein entries.",
+      "why_it_matters": "Accurate 3D RNA models are essential for understanding RNA function and for designing RNA‑targeted therapeutics. By leveraging LLM‑guided search, the method could accelerate structural prediction without relying on time‑consuming techniques like X‑ray crystallography, NMR, or cryo‑EM, potentially expanding the pool of usable RNA structures for research and drug discovery."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.7,
+      "developer_impact": "Implementing PMI-OE may require integrating new uncertainty-propagation modules into existing LLM pipelines, potentially changing how developers monitor and handle intermediate decisions.",
+      "event_id": "evt_01db41fa58a239a8",
+      "first_seen": "2026-12-14T05:00:00Z",
+      "headline": "New method PMI-OE propagates decision uncertainty to final outcomes in multi-step LLM agents",
+      "last_updated": "2026-12-14T05:00:00Z",
+      "score": 5.84,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
+          "url": "https://arxiv.org/abs/2612.17799"
+        }
+      ],
+      "what_happened": "Researchers introduced PMI-OE, a technique that quantifies and propagates uncertainty from each decision step of an LLM agent through to the final answer or terminal state, addressing the limitation of existing methods that only measure uncertainty at token, action, or trajectory levels.",
+      "why_it_matters": "Outcome-level uncertainty gives developers a clearer signal about the reliability of an LLM system’s end result, enabling better risk assessment, debugging, and resource allocation when deploying multi-step AI agents."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.9,
+      "event_id": "evt_aa149d83f937d6ab",
+      "first_seen": "2026-12-14T17:00:00Z",
+      "headline": "Google launches Gemini agent in US, Canada, Australia, and South Korea",
+      "last_updated": "2026-12-14T17:00:00Z",
+      "score": 5.692,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        }
+      ],
+      "what_happened": "Google has made its new Gemini AI agent available to users in the United States, Canada, Australia, and South Korea, positioning it against competing agents such as Muse and Instinct.",
+      "why_it_matters": "The rollout expands Gemini's user base and signals a direct challenge to other AI agents, potentially shifting market dynamics and user adoption among competing services."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.96,
+      "developer_impact": "Developers can download SpectraNet to train, fine‑tune, and benchmark multimodal AI models for spectroscopy tasks, using the provided Raman/XRD benchmark as a reference point for performance evaluation.",
+      "event_id": "evt_1e0c718e8df8f923",
+      "first_seen": "2026-12-14T05:00:00Z",
+      "headline": "SpectraNet benchmark released with 241k multimodal spectra for material identification",
+      "last_updated": "2026-12-14T05:00:00Z",
+      "score": 5.64,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
+          "url": "https://arxiv.org/abs/2612.17756"
+        }
+      ],
+      "what_happened": "The authors introduced SpectraNet, an experimental benchmark that includes 241,194 Raman, X‑ray diffraction, infrared and mass spectra linked to 50,046 release‑level material identities, and provide a curated Raman/XRD benchmark for evaluation.",
+      "why_it_matters": "The dataset offers a large, experimentally measured, multimodal collection with explicit material labels, allowing more realistic training and benchmarking of AI models for spectroscopy‑based material identification and supporting research on multimodal learning approaches."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Developers can incorporate RPOS into pipelines for learning hierarchical behaviors, needing to supply an action dictionary and skill count, and can expect to handle variable action orders and repairs without hand‑crafting skill definitions.",
+      "event_id": "evt_44d180b5ee48a808",
+      "first_seen": "2026-12-14T05:00:00Z",
+      "headline": "Probabilistic model infers reusable partial-order skills from agent traces",
+      "last_updated": "2026-12-14T05:00:00Z",
+      "score": 5.64,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Learning Reusable Partial-Order Skills from Agent Traces",
+          "url": "https://arxiv.org/abs/2612.17451"
+        }
+      ],
+      "what_happened": "The paper introduces Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, skill assignments, and shared precedence constraints from action‑labelled agent traces. The model requires an action dictionary and a predefined number of skills, then automatically discovers skill decompositions and partial orders that capture alternative action sequences, repetitions, and repairs.",
+      "why_it_matters": "By capturing flexible ordering and repair within procedural data, RPOS enables more accurate learning of reusable skills, which can improve downstream planning, transfer learning, and automation systems that rely on hierarchical skill representations."
+    }
+  ]
+}
