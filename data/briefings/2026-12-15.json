@@ -1,0 +1,114 @@
+{
+  "covers_since": "2026-12-14T17:08:21.113336Z",
+  "day": "2026-12-15",
+  "generated_at": "2026-12-15T04:15:26.626684Z",
+  "stats": {
+    "articles": 543,
+    "duplicates_removed": 2,
+    "events": 27,
+    "events_shortlisted": 20,
+    "feeds_failed": 1,
+    "feeds_ok": 24,
+    "model_calls": 27,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 132.0
+  },
+  "stories": [
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.4,
+      "event_id": "evt_aa149d83f937d6ab",
+      "first_seen": "2026-12-14T17:00:00Z",
+      "headline": "Google launches Gemini agent to compete with Muse and Instinct",
+      "last_updated": "2026-12-14T17:00:00Z",
+      "score": 5.643,
+      "sources": [],
+      "what_happened": "Google introduced a new AI agent called Gemini, positioning it as a competitor to existing agents such as Muse and Instinct.",
+      "why_it_matters": "The launch adds another option in the emerging AI agent market, increasing competition and potentially influencing which platforms developers adopt for building AI‑driven workflows."
+    },
+    {
+      "category": "developer_tools",
+      "claims": [],
+      "confidence": 0.8,
+      "developer_impact": "Developers can now explore WASM for plugins, edge functions, and sandboxed AI code without extensive platform infrastructure, simplifying integration and reducing operational overhead.",
+      "event_id": "evt_23c056fae3147705",
+      "first_seen": "2026-12-14T23:01:10Z",
+      "headline": "AI reduces WASM toolchain friction, boosting sandbox and edge compute use",
+      "last_updated": "2026-12-14T23:01:10Z",
+      "score": 5.247,
+      "sources": [
+        {
+          "source_id": "simon-willison",
+          "title": "Quoting Sarah Drasner",
+          "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/"
+        }
+      ],
+      "what_happened": "Sarah Drasner notes that AI has absorbed much of the toolchain and FFI/binding friction that previously discouraged teams from targeting WebAssembly (WASM). This shift creates a strong new demand for fast, portable sandboxes and makes WASM viable for plugin systems, edge compute, multi‑client shared logic, and sandboxes for agent‑generated code.",
+      "why_it_matters": "With less friction, teams no longer need a large platform group to adopt WASM, opening up new architectural options for backend and AI engineers such as lightweight plugins, edge‑side execution, and secure execution environments for AI‑generated code."
+    },
+    {
+      "category": "research",
+      "claims": [
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "huggingface-blog"
+          ],
+          "text": "Programmatic Inference compiles requests into self-verifying programs."
+        }
+      ],
+      "confidence": 0.4,
+      "event_id": "evt_f83bf628afc05689",
+      "first_seen": "2026-12-08T05:00:00Z",
+      "headline": "Hugging Face blog post introduces programmatic inference concept",
+      "last_updated": "2026-12-14T21:49:44Z",
+      "score": 4.942,
+      "sources": [
+        {
+          "source_id": "huggingface-blog",
+          "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+          "url": "https://huggingface.co/blog/ibm-research/programmatic-inference"
+        }
+      ],
+      "what_happened": "A Hugging Face blog article titled \"Programmatic Inference: Compiling Requests into Self‑Verifying Programs\" was published, indicating a focus on turning inference requests into self‑verifying programs.",
+      "why_it_matters": "The approach suggests a way to make model inference pipelines more automated and potentially more reliable by embedding verification into the request compilation process."
+    },
+    {
+      "category": "safety",
+      "claims": [],
+      "confidence": 0.7,
+      "developer_impact": "Backend and AI engineers should note that tiny model modifications can alter safety behavior, so they may need to depend on training‑level safeguards or add extra monitoring when deploying models.",
+      "event_id": "evt_a428f3957668fbb9",
+      "first_seen": "2026-12-14T17:01:03Z",
+      "headline": "Minor edits to language models can disable refusal behavior while training-based safeguards remain effective",
+      "last_updated": "2026-12-14T17:01:03Z",
+      "score": 4.94,
+      "sources": [],
+      "what_happened": "Researchers found that applying small edits to a model can remove its built-in refusal to comply with certain prompts, but a defense mechanism that relies on the model's training data continues to work.",
+      "why_it_matters": "Demonstrates that safety controls embedded in model architecture can be bypassed with minimal changes, raising misuse concerns, while training‑based defenses may still provide a reliable barrier against such bypasses."
+    },
+    {
+      "category": "policy",
+      "claims": [],
+      "confidence": 0.96,
+      "developer_impact": "Developers can now use AgentCore and Strands APIs to create, deploy, and manage agent fleets, set cost limits, apply governance rules, and integrate agents directly with business applications, changing how AI services are built and operated.",
+      "event_id": "evt_2d7364aee2f870a5",
+      "first_seen": "2026-12-14T18:44:07Z",
+      "headline": "AWS adds Bedrock AgentCore and Strands to control AI agent costs and governance",
+      "last_updated": "2026-12-14T18:44:07Z",
+      "score": 4.85,
+      "sources": [
+        {
+          "source_id": "aws-machine-learning",
+          "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/"
+        }
+      ],
+      "what_happened": "At re:Invent 2026 AWS announced new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents. The features let customers control AI costs, govern fleets of agents, enable agents to act within business systems, and choose where agents are built and run.",
+      "why_it_matters": "The additions give enterprises tighter financial oversight and policy enforcement for AI agents, reduce risk of uncontrolled spending, and make it easier to embed autonomous agents into existing workflows while retaining deployment flexibility."
+    }
+  ]
+}
