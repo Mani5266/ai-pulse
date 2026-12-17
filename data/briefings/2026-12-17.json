@@ -1,0 +1,117 @@
+{
+  "covers_since": "2026-12-16T08:16:41.131763Z",
+  "day": "2026-12-17",
+  "generated_at": "2026-12-17T08:18:58.505515Z",
+  "stats": {
+    "articles": 523,
+    "duplicates_removed": 2,
+    "events": 120,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 26,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 137.4
+  },
+  "stories": [
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.7,
+      "developer_impact": "Developers may gain a new AI‑augmented workflow that links LLM‑based reasoning with simulation tools, potentially offering APIs or libraries for integrating language models into design optimization pipelines.",
+      "event_id": "evt_3e189194fb4594f5",
+      "first_seen": "2026-12-17T05:00:00Z",
+      "headline": "AIDE introduces autonomous multi‑agent AI for inverse design of stretchable electronics",
+      "last_updated": "2026-12-17T05:00:00Z",
+      "score": 5.99,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+          "url": "https://arxiv.org/abs/2612.25217"
+        }
+      ],
+      "what_happened": "The paper announces AIDE, an end‑to‑end autonomous framework that combines large language models and vision‑language models to drive a reasoning‑simulation‑optimization loop for the inverse structural design of stretchable electronic devices, integrating these models with finite‑element simulations.",
+      "why_it_matters": "Designing stretchable electronics currently requires extensive expertise and is time‑consuming because improvements in stretchability often degrade electrical performance. By automating the design loop, AIDE could speed up prototyping, reduce reliance on specialist knowledge, and enable more rapid exploration of design trade‑offs."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.7,
+      "event_id": "evt_c414574a156a1941",
+      "first_seen": "2026-12-17T01:09:22Z",
+      "headline": "Meta's Muse agent adds image and video generation with cross‑app sharing",
+      "last_updated": "2026-12-17T01:09:22Z",
+      "score": 5.793,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+        }
+      ],
+      "what_happened": "Meta has updated its Muse AI agent so that users can now generate both images and videos and share the resulting media across Meta's various apps.",
+      "why_it_matters": "The new capability enables a surge of AI‑generated visual content on Meta platforms, potentially affecting user engagement, content moderation, and the overall volume of holiday‑season media."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.85,
+      "developer_impact": "Implementing CLAREX requires integrating term‑expansion modules, query‑reformulation logic, and a graph‑structured memory store, which may affect backend architecture and AI pipeline design for legal search applications.",
+      "event_id": "evt_144e71b5ee9df227",
+      "first_seen": "2026-12-17T05:00:00Z",
+      "headline": "New CLAREX system improves legal article retrieval with term expansion and graph‑based memory",
+      "last_updated": "2026-12-17T05:00:00Z",
+      "score": 5.74,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+          "url": "https://arxiv.org/abs/2612.25402"
+        }
+      ],
+      "what_happened": "Researchers introduced CLAREX, a collaborative legal agent that expands query terms and reformulates searches using a graph‑based experiential memory to better match informal user queries with formal legal statutes.",
+      "why_it_matters": "By addressing the mismatch between lay language and legal terminology, CLAREX aims to increase the relevance of retrieved legal documents, potentially speeding up legal research and reducing reliance on purely textual similarity methods."
+    },
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.8,
+      "event_id": "evt_c4216e1eab126aa1",
+      "first_seen": "2026-12-16T22:01:11Z",
+      "headline": "Google launches Titanium, a dedicated frontier cyber AI model",
+      "last_updated": "2026-12-16T22:01:11Z",
+      "score": 5.693,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+        }
+      ],
+      "what_happened": "Google introduced Titanium, its first dedicated frontier cyber model, which the company says has significant capabilities and was used by researchers to uncover zero‑day vulnerabilities in critical systems.",
+      "why_it_matters": "The model shows that advanced AI can assist cybersecurity research by speeding the discovery of previously unknown flaws in important infrastructure, potentially improving defensive measures and highlighting AI's role in cyber risk analysis."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Developers can integrate Bedrock‑powered agents into AWS environments to add autonomous threat hunting and remediation, requiring familiarity with AWS services, Bedrock APIs, and security‑control configurations.",
+      "event_id": "evt_e3010c50a3fa0f6b",
+      "first_seen": "2026-12-16T19:53:32Z",
+      "headline": "Sevii launches autonomous cyber defense platform on AWS using Bedrock",
+      "last_updated": "2026-12-16T19:53:32Z",
+      "score": 5.54,
+      "sources": [
+        {
+          "source_id": "aws-machine-learning",
+          "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/"
+        }
+      ],
+      "what_happened": "Sevii built an Autonomous Defense and Remediation (ADR) platform on Amazon Web Services, leveraging Amazon Bedrock to run autonomous Cyber Warrior agents that automatically hunt, investigate, and remediate security threats at machine speed. The post details the platform’s AWS architecture, a customer deployment example, and security controls to consider.",
+      "why_it_matters": "Automating threat detection and response can reduce response times and human workload, potentially improving security posture for organizations using AWS. Using Bedrock’s foundation models enables AI‑driven decision‑making in cyber defense."
+    }
+  ]
+}
