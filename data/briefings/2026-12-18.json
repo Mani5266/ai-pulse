@@ -1,0 +1,99 @@
+{
+  "covers_since": "2026-12-17T08:16:41.131763Z",
+  "day": "2026-12-18",
+  "generated_at": "2026-12-18T07:59:35.948601Z",
+  "stats": {
+    "articles": 523,
+    "duplicates_removed": 1,
+    "events": 127,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 24,
+    "model_failures": 1,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 133.3
+  },
+  "stories": [
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Backend and AI engineers should experiment with UIH serialization schemes, incorporate recency tokens, and treat media type explicitly when fine‑tuning LLMs for recommendation tasks, as these changes can substantially improve recall metrics.",
+      "event_id": "evt_431783c0684d5970",
+      "first_seen": "2026-12-18T05:00:00Z",
+      "headline": "Formatting user interaction histories boosts LLM recommendation recall up to 70%",
+      "last_updated": "2026-12-18T05:00:00Z",
+      "score": 6.34,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-lg",
+          "title": "Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval",
+          "url": "https://arxiv.org/abs/2612.27648"
+        }
+      ],
+      "what_happened": "Researchers fine‑tuned large language models on user interaction histories (UIHs) for feed recommendation and varied only the UIH serialization format while keeping the model, semantic IDs, and training recipe constant. This change increased exact Recall@400 by up to 69.6% for photo posts and 32.7% for video posts. The study identified recency tokens as beneficial and noted that media type was the largest single factor affecting performance.",
+      "why_it_matters": "The results show that how interaction data is formatted can dramatically affect recommendation quality, meaning that engineering effort on data preprocessing can yield large gains without altering model architecture or training procedures. For large‑scale feed systems, this can improve user engagement and reduce computational overhead of model redesigns."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.85,
+      "developer_impact": "LACE provides a concrete benchmark developers can use to test compressed LLM agents, helping them assess whether low‑rank techniques preserve needed capabilities before integration.",
+      "event_id": "evt_6371aa88fcfe0795",
+      "first_seen": "2026-12-18T05:00:00Z",
+      "headline": "Low-rank factorization's impact on LLM agent capabilities evaluated with new LACE benchmark",
+      "last_updated": "2026-12-18T05:00:00Z",
+      "score": 5.84,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+          "url": "https://arxiv.org/abs/2612.27611"
+        }
+      ],
+      "what_happened": "Researchers introduced LACE, a systematic evaluation suite that measures how low‑rank factorization of large language model agents affects five agentic capabilities: workflow generation, tool use, complex instruction following, long‑context understanding, and interactive real‑world application.",
+      "why_it_matters": "The study quantifies the trade‑off between computational/memory savings from low‑rank compression and potential degradation of agentic performance, informing decisions about deploying more efficient LLM agents in production."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Developers can now use a shared template and Jenkins pipeline to provision models, and rely on a Claude‑Code/BEDROCK agent to automate repetitive setup tasks, cutting weeks of manual work to a few hours. This changes the workflow to be more automated and faster for new model integration.",
+      "event_id": "evt_4bec82c29a7bd808",
+      "first_seen": "2026-12-17T18:31:34Z",
+      "headline": "GS Caltex cuts model onboarding to hours with unified Jenkins pipeline and Claude‑Code/BEDROCK agent",
+      "last_updated": "2026-12-17T18:31:34Z",
+      "score": 5.74,
+      "sources": [
+        {
+          "source_id": "aws-machine-learning",
+          "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"
+        }
+      ],
+      "what_happened": "GS Caltex and GS Neotek consolidated their existing machine‑learning models onto a single standard template and a single Jenkins pipeline. They also built an automation agent using Claude Code and Amazon Bedrock that can run many ML projects in parallel. The new process reduced the time to onboard a new model from about one week to a median of 4.3 hours.",
+      "why_it_matters": "The drastic reduction in onboarding time speeds up experimentation and deployment, lowers operational effort, and showcases the potential of agent‑driven MLOps to improve productivity in large‑scale ML environments. It may encourage other organizations to adopt similar template‑based pipelines and AI agents for scaling ML workloads."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.68,
+      "developer_impact": "Developers of clinical AI systems may need to integrate similarity‑based retrieval modules that select relevant prior patient records and concatenate them with current case data before prompting LLMs, requiring changes to data pipelines and prompt engineering.",
+      "event_id": "evt_324818d96bf6697c",
+      "first_seen": "2026-12-18T05:00:00Z",
+      "headline": "Study shows patient‑similarity retrieval improves LLM predictions of long hospital stays",
+      "last_updated": "2026-12-18T05:00:00Z",
+      "score": 5.64,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
+          "url": "https://arxiv.org/abs/2612.27409"
+        }
+      ],
+      "what_happened": "Researchers evaluated whether adding clinically relevant historical patient records as context improves large language model (LLM) predictions on longitudinal electronic health records. Using the MIMIC‑IV v2.2 dataset, they retrieved similar patient histories and fed them to an LLM to predict prolonged hospital length of stay (≥7 days) and intensive‑care outcomes, reporting performance gains over baseline LLMs without such context.",
+      "why_it_matters": "If LLMs can more accurately predict outcomes like extended stays or ICU needs, hospitals could allocate resources earlier and intervene sooner, potentially reducing costs and improving patient care. The approach demonstrates that targeted, patient‑specific context can mitigate the sensitivity of LLMs to input selection in clinical settings."
+    }
+  ]
+}
