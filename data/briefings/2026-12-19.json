@@ -1,0 +1,159 @@
+{
+  "covers_since": "2026-12-18T07:57:22.697373Z",
+  "day": "2026-12-19",
+  "generated_at": "2026-12-19T07:42:56.737013Z",
+  "stats": {
+    "articles": 448,
+    "duplicates_removed": 0,
+    "events": 40,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 27,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 133.1
+  },
+  "stories": [
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Developers can now send and receive video streams via the API, requiring handling of video data formats, bandwidth, and latency. Integration will involve new API parameters for video input/output and likely updated SDKs.",
+      "event_id": "evt_59a3bc9939b05d6b",
+      "first_seen": "2026-12-18T08:00:00Z",
+      "headline": "OpenAI launches GPT-Live-1.2 with full-duplex video for ChatGPT and API",
+      "last_updated": "2026-12-18T08:00:00Z",
+      "score": 5.9,
+      "sources": [
+        {
+          "source_id": "openai",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        }
+      ],
+      "what_happened": "OpenAI announced GPT-Live-1.2, which adds full-duplex video capability to both the ChatGPT product and the OpenAI API. The model can view shared video while listening and respond in real time.",
+      "why_it_matters": "Real-time two-way video enables developers to create applications that combine visual and conversational AI, supporting more interactive experiences such as live video assistants, tutoring, or remote support."
+    },
+    {
+      "category": "security",
+      "claims": [],
+      "confidence": 0.3,
+      "event_id": "evt_8d76e4de44fb7268",
+      "first_seen": "2026-12-18T20:56:56Z",
+      "headline": "Redis confirms GitHub breach involving hijacked accounts and signing key",
+      "last_updated": "2026-12-18T20:56:56Z",
+      "score": 5.457,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+          "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+        }
+      ],
+      "what_happened": "Redis confirmed that a breach at GitHub involved hijacked user accounts accessing the package signing key.",
+      "why_it_matters": "The document does not specify the consequences of the signing key exposure."
+    },
+    {
+      "category": "other",
+      "claims": [
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "hacker-news"
+          ],
+          "text": "The Mistral 5 Nano model has 95 billion parameters."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "hacker-news"
+          ],
+          "text": "The Mistral 5 Nano model achieved 107.9 tokens per second on a single RTX 3090."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "hacker-news"
+          ],
+          "text": "The Show HN post is linked to the GitHub repository https://github.com/V3sr/chonk.cpp."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "hacker-news"
+          ],
+          "text": "The Show HN post has received 276 points on Hacker News."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "hacker-news"
+          ],
+          "text": "The Show HN post has 86 comments on Hacker News."
+        }
+      ],
+      "confidence": 0.7,
+      "developer_impact": "Developers can consider using the chonk.cpp codebase to run Mistral‑5‑Nano (95B) on a single RTX 3090, enabling high‑throughput inference without multi‑GPU clusters.",
+      "event_id": "evt_12be5a024826a820",
+      "first_seen": "2026-12-17T12:00:06Z",
+      "headline": "107.9 tokens/s inference on RTX 3090 using Mistral 5 Nano 95B model",
+      "last_updated": "2026-12-18T19:57:18Z",
+      "score": 5.11,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+          "url": "https://github.com/V3sr/chonk.cpp"
+        }
+      ],
+      "what_happened": "A Show HN post reports achieving 107.9 tokens per second on a single RTX 3090 GPU when running the 95‑billion‑parameter Mistral‑5‑Nano model, using the chonk.cpp implementation.",
+      "why_it_matters": "The result demonstrates that very large language models can be served at near‑real‑time speeds on consumer‑grade hardware, potentially lowering cost and latency for backend AI services."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "The initiative highlights demand for tools that connect AI hypothesis generation with experimental pipelines, encouraging developers to build APIs, data‑management, and validation frameworks for AI‑driven scientific workflows.",
+      "event_id": "evt_2eba8025ec27688d",
+      "first_seen": "2026-12-18T13:00:03Z",
+      "headline": "Anthropic offers up to $100 million in grants for scientists to test Claude AI’s biology conjectures",
+      "last_updated": "2026-12-18T13:00:03Z",
+      "score": 4.992,
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
+        }
+      ],
+      "what_happened": "Anthropic announced that its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology and is seeking human scientists to experimentally test these AI‑generated conjectures, offering up to $100 million in grant funding to support the validation work.",
+      "why_it_matters": "If the AI‑generated hypotheses can be validated, it could accelerate biological research and provide evidence of practical utility for large language models in scientific discovery, while the grant program may foster collaborations between AI developers and experimental labs."
+    },
+    {
+      "category": "infrastructure",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Backend and AI engineers can input concrete latency, throughput, or cost numbers and receive ready‑to‑deploy recommendations flagged as meeting or not meeting those targets, simplifying tuning and deployment pipelines.",
+      "event_id": "evt_66fb6d5229406270",
+      "first_seen": "2026-12-18T18:44:55Z",
+      "headline": "Amazon SageMaker adds numeric performance targets to inference recommendations",
+      "last_updated": "2026-12-18T18:44:55Z",
+      "score": 4.915,
+      "sources": [
+        {
+          "source_id": "aws-machine-learning",
+          "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+          "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/"
+        }
+      ],
+      "what_happened": "SageMaker AI inference recommendations now let users specify exact numeric targets for latency, throughput, or cost instead of only directional goals like \"lowest cost\" or \"lowest latency\". Recommendations are returned with a MET or NOT_MET status against the supplied target and are ready for deployment.",
+      "why_it_matters": "Developers can precisely align model deployments with service-level objectives, reducing trial‑and‑error and potentially lowering expenses by only selecting configurations that meet defined performance thresholds."
+    }
+  ]
+}
