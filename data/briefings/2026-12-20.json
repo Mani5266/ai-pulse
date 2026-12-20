@@ -1,0 +1,151 @@
+{
+  "covers_since": "2026-12-19T07:50:47.835996Z",
+  "day": "2026-12-20",
+  "generated_at": "2026-12-20T07:52:35.660610Z",
+  "stats": {
+    "articles": 448,
+    "duplicates_removed": 0,
+    "events": 18,
+    "events_shortlisted": 18,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 24,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 107.8
+  },
+  "stories": [
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.8,
+      "developer_impact": "Developers can leverage a more cost‑effective, high‑throughput model for backend AI services, potentially lowering infrastructure spend and improving response times.",
+      "event_id": "evt_645af50809bccd5c",
+      "first_seen": "2026-12-20T02:44:21Z",
+      "headline": "DeepSeek releases v4.1 1214 Flash model, billed as cheapest and fastest uncensored LLM",
+      "last_updated": "2026-12-20T02:44:21Z",
+      "score": 5.003,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+        }
+      ],
+      "what_happened": "DeepSeek announced the v4.1 1214 Flash language model, stating it runs at 812 tokens per second and is the cheapest and fastest uncensored model available.",
+      "why_it_matters": "Higher token throughput at lower cost can reduce inference expenses and latency for applications that require large‑scale or real‑time generation, especially where uncensored outputs are needed."
+    },
+    {
+      "category": "research",
+      "claims": [
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "sebastian-raschka"
+          ],
+          "text": "Sebastian Raschka published a LLM Research Roundup titled \"December 2026 LLM Research Roundup\"."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "sebastian-raschka"
+          ],
+          "text": "The December 2026 LLM Research Roundup includes a section on Looped Transformers."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "sebastian-raschka"
+          ],
+          "text": "The December 2026 LLM Research Roundup includes a section on Qwen4 on the DGX Spark."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "sebastian-raschka"
+          ],
+          "text": "The December 2026 LLM Research Roundup includes a section on the Open-Weight Gap."
+        }
+      ],
+      "confidence": 0.2,
+      "event_id": "evt_726b18bad73808bd",
+      "first_seen": "2026-11-19T05:00:00Z",
+      "headline": "Reference to Looped Transformers, Qwen4 on DGX Spark, and Open-Weight Gap",
+      "last_updated": "2026-12-19T12:51:30Z",
+      "score": 3.973,
+      "sources": [
+        {
+          "source_id": "sebastian-raschka",
+          "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+          "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4"
+        }
+      ],
+      "what_happened": "The document titled \"Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap\" mentions these three topics but provides no further details about any new research results, implementations, or findings.",
+      "why_it_matters": "Because the document lacks specifics, the significance of these topics for the field or for practitioners cannot be determined from the provided text."
+    },
+    {
+      "category": "security",
+      "claims": [],
+      "confidence": 0.8,
+      "developer_impact": "Developers who rely on 1Password on Linux will need to switch to supported operating systems or find alternative password‑management solutions.",
+      "event_id": "evt_4ef270c9ce5fb7f8",
+      "first_seen": "2026-12-19T15:15:45Z",
+      "headline": "1Password to discontinue Linux device usage after breach from fake job interview",
+      "last_updated": "2026-12-19T15:15:45Z",
+      "score": 3.958,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "1Password to stop using Linux devices after fake job interview led to breach",
+          "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
+        }
+      ],
+      "what_happened": "1Password announced it will stop using Linux devices after a security breach that was triggered by a bogus job interview attempt.",
+      "why_it_matters": "The breach shows that social‑engineering attacks can compromise corporate security, leading the company to remove an entire platform from its trusted device fleet."
+    },
+    {
+      "category": "infrastructure",
+      "claims": [],
+      "confidence": 0.6,
+      "developer_impact": "Backend and AI engineers may need to switch to other models or adjust prompts when working with biological code, as Opus 5.5 appears to enforce content restrictions on that domain.",
+      "event_id": "evt_74ceec1c306f237a",
+      "first_seen": "2026-12-19T18:29:30Z",
+      "headline": "Opus 5.5 blocks biology‑adjacent code, degrading Claude for Science performance",
+      "last_updated": "2026-12-19T18:29:30Z",
+      "score": 3.857,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "url": "https://news.ycombinator.com/item?id=50968353"
+        }
+      ],
+      "what_happened": "A postdoc reports that the Opus 5.5 model refuses to process code related to biomedical research, causing a drop in output quality for users of the Claude For Science subscription after about two months of use.",
+      "why_it_matters": "If the model blocks biology‑related code, researchers and developers relying on Claude for scientific computing lose a tool, potentially slowing AI‑assisted analysis in the life‑sciences domain."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.45,
+      "developer_impact": "Developers may need to design systems that handle more autonomous AI agents and address heightened scrutiny.",
+      "event_id": "evt_9052a0a184a38245",
+      "first_seen": "2026-12-19T15:00:00Z",
+      "headline": "AI models become more capable, shifting from chatbots to agents, sparking greater public backlash",
+      "last_updated": "2026-12-19T15:00:00Z",
+      "score": 3.642,
+      "sources": [
+        {
+          "source_id": "the-verge-ai",
+          "title": "The year AI got better, and the backlash got worse",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
+        }
+      ],
+      "what_happened": "In the past year AI models improved dramatically, moving beyond simple chatbots to more autonomous agents, according to a year‑end review by The Verge.",
+      "why_it_matters": "The increased capability expands potential applications but also intensifies public concern and backlash, which could influence regulation and adoption."
+    }
+  ]
+}
