@@ -1,0 +1,119 @@
+{
+  "covers_since": "2026-12-20T08:41:10.875963Z",
+  "day": "2026-12-21",
+  "generated_at": "2026-12-21T08:43:08.990025Z",
+  "stats": {
+    "articles": 523,
+    "duplicates_removed": 0,
+    "events": 93,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 25,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 118.1
+  },
+  "stories": [
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.78,
+      "developer_impact": "Engineers can apply the router‑based calibration to quantize MoE models with fewer calibration samples, potentially simplifying deployment pipelines and improving runtime efficiency.",
+      "event_id": "evt_0f032f4b464d384d",
+      "first_seen": "2026-12-21T05:00:00Z",
+      "headline": "New PTQ method calibrates MoE quantization using the router to address expert starvation",
+      "last_updated": "2026-12-21T05:00:00Z",
+      "score": 5.99,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "No Expert Left Behind: Calibrating MoE Quantization from the Router Itself",
+          "url": "https://arxiv.org/abs/2612.29854"
+        }
+      ],
+      "what_happened": "The paper introduces a post‑training quantization technique for mixture‑of‑experts language models that derives calibration directly from the MoE router, mitigating expert starvation where some experts receive too few tokens for traditional calibration.",
+      "why_it_matters": "Accurate quantization reduces memory and compute costs for large MoE models, enabling more efficient deployment without sacrificing performance, especially when calibration data is limited."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.96,
+      "developer_impact": "Developers can adopt the GMAtari API and evaluation pipeline to benchmark their agents against a common standard, reducing the need to custom‑configure ALE settings and simplifying result reporting.",
+      "event_id": "evt_b485a42513ccf15e",
+      "first_seen": "2026-12-21T05:00:00Z",
+      "headline": "GMAtari benchmark released to standardize Atari RL evaluation",
+      "last_updated": "2026-12-21T05:00:00Z",
+      "score": 5.99,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-lg",
+          "title": "GMAtari: An Atari Benchmark With Standardized Interface and Evaluation",
+          "url": "https://arxiv.org/abs/2612.29626"
+        }
+      ],
+      "what_happened": "The paper introduces GMAtari, a new benchmark for the Arcade Learning Environment (ALE) that provides a standardized interface, fixed environment configurations, unified training protocols, and consistent statistical analysis methods for reinforcement‑learning research on Atari games.",
+      "why_it_matters": "By removing variations in setup and evaluation, GMAtari makes results from different studies directly comparable, improving reproducibility and accelerating progress in algorithm development for Atari‑based RL tasks."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.78,
+      "developer_impact": "Evaluation pipelines may need to incorporate the new IM‑ML estimation algorithm or libraries that implement it, changing how backend systems collect responses and compute model scores. Existing IRT tools may require adaptation or replacement.",
+      "event_id": "evt_123309ed1f85c1a5",
+      "first_seen": "2026-12-21T05:00:00Z",
+      "headline": "Item-Marginalized Maximum Likelihood Method Adapts IRT for Large-Scale LLM Evaluation",
+      "last_updated": "2026-12-21T05:00:00Z",
+      "score": 5.94,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+          "url": "https://arxiv.org/abs/2612.29610"
+        }
+      ],
+      "what_happened": "Researchers observed that traditional Item Response Theory (IRT) assumes many examinees and few items, while modern LLM evaluation involves a small number of models tested on hundreds or thousands of benchmark items. To address this mismatch, they developed an item‑marginalized maximum likelihood (IM‑ML) estimation approach tailored to the LLM regime, redefining how IRT parameters are inferred for such data.",
+      "why_it_matters": "The IM‑ML method aligns IRT estimation with the actual data geometry of LLM benchmarking, leading to more accurate model rankings, better benchmark analysis, and potentially lower evaluation costs because it can make more efficient use of large item sets."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.85,
+      "developer_impact": "Implementations of LLM inference may need to expose or compute Answer and Path probabilities during generation, allowing back‑end pipelines to decide when to stop or prune paths based on these signals, which could change inference orchestration and resource budgeting.",
+      "event_id": "evt_8af9cbe1af575d7b",
+      "first_seen": "2026-12-21T05:00:00Z",
+      "headline": "Probability-Guided Reasoning adds answer and path probabilities to steer test-time compute",
+      "last_updated": "2026-12-21T05:00:00Z",
+      "score": 5.64,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+          "url": "https://arxiv.org/abs/2612.29759"
+        }
+      ],
+      "what_happened": "The paper introduces Probability-Guided Reasoning (PGR), a test-time reasoning paradigm that uses two intermediate probabilities read on demand: Answer Probability, which estimates each candidate answer's likelihood of being correct, and Path Probability, which predicts whether extending the current reasoning path will be beneficial. This replaces conventional test-time scaling that generates full reasoning paths, selects answers only from final token outputs, and relies on heuristic consensus for stopping.",
+      "why_it_matters": "By providing intermediate confidence signals, PGR enables dynamic allocation of compute during inference, potentially reducing unnecessary reasoning steps and allowing more informed answer selection before the final token is produced. This addresses inefficiencies and rigidity in existing test-time scaling methods."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.68,
+      "developer_impact": "Developers may need to redesign GR pipelines to avoid flattening sequences into token streams, which could simplify model architectures and reduce GPU memory/compute requirements.",
+      "event_id": "evt_b3b5bdbbd059fa9d",
+      "first_seen": "2026-12-21T05:00:00Z",
+      "headline": "Paper proposes decoupling item sequences from tokens to cut cost in generative retrieval",
+      "last_updated": "2026-12-21T05:00:00Z",
+      "score": 5.64,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+          "url": "https://arxiv.org/abs/2612.29693"
+        }
+      ],
+      "what_happened": "An arXiv pre‑print (arXiv:2612.29693v1) argues that current generative retrieval (GR) systems treat user‑item histories like language, flattening an N‑item sequence into N×L tokens for L semantic‑ID layers. This design introduces quantization loss and high computational complexity (O(N^2L^2) attention, O(NL) linear). The authors propose separating the item sequence from discrete token representation to avoid those costs, though detailed method is not provided in the excerpt.",
+      "why_it_matters": "If the proposed decoupling reduces quantization loss and lowers the asymptotic compute of attention and linear layers, generative recommendation models could run faster and scale to longer histories, potentially improving latency and resource usage in production systems."
+    }
+  ]
+}
