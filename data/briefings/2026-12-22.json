@@ -1,0 +1,165 @@
+{
+  "covers_since": "2026-12-21T08:41:28.097824Z",
+  "day": "2026-12-22",
+  "generated_at": "2026-12-22T08:43:32.144716Z",
+  "stats": {
+    "articles": 448,
+    "duplicates_removed": 1,
+    "events": 46,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 26,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 124.1
+  },
+  "stories": [
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Developers can access Pi Roam’s codebase to build or extend agentic applications and may benefit from community contributions and the resources enabled by the recent funding.",
+      "event_id": "evt_03c0ca85acbc4827",
+      "first_seen": "2026-12-21T17:00:00Z",
+      "headline": "Earendil launches Pi Roam, an open-source agentic OS, after $25M seed round",
+      "last_updated": "2026-12-21T17:00:00Z",
+      "score": 5.792,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+        }
+      ],
+      "what_happened": "Earendil, the maker of the Pi coding harness, announced the release of Pi Roam, an open-source agentic operating system, and disclosed that it has raised $25 million in seed funding.",
+      "why_it_matters": "An open-source agentic OS could serve as a new platform for building autonomous AI agents, potentially lowering barriers for developers to integrate and orchestrate AI capabilities."
+    },
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.96,
+      "developer_impact": "Developers can integrate the upgraded models to leverage 3D generation or reasoning in their services while paying the same fees as prior versions, simplifying adoption and budgeting.",
+      "event_id": "evt_185177abc14da3a3",
+      "first_seen": "2026-12-21T19:30:00Z",
+      "headline": "Anthropic launches Sonnet and Opus models with added 3D capabilities, keeping prices unchanged",
+      "last_updated": "2026-12-21T19:30:00Z",
+      "score": 5.743,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+        }
+      ],
+      "what_happened": "Anthropic announced the release of updated Sonnet and Opus AI models that include enhanced 3D skills. The company stated that pricing for both models will remain the same as before.",
+      "why_it_matters": "The new 3D capabilities expand the range of tasks these models can handle, potentially enabling more sophisticated generative‑AI applications in areas like virtual environments, design, and simulation without increasing costs for users."
+    },
+    {
+      "category": "benchmark",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Developers using Bedrock AgentCore can create and version calibration datasets, integrate SME scoring into their evaluation pipelines, and benchmark new or updated LLM judges against a stable human‑grounded reference, improving confidence in model updates.",
+      "event_id": "evt_695ac4b79f5277ec",
+      "first_seen": "2026-12-21T21:20:55Z",
+      "headline": "Amazon Bedrock AgentCore introduces calibration workflow for LLM judges using human expert data",
+      "last_updated": "2026-12-21T21:20:55Z",
+      "score": 5.52,
+      "sources": [
+        {
+          "source_id": "aws-machine-learning",
+          "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+          "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/"
+        }
+      ],
+      "what_happened": "Amazon Bedrock AgentCore now supports calibrating LLM-as-a-judge evaluators by generating a calibration dataset from stored sessions. The workflow captures subject‑matter‑expert (SME) ground‑truth scores, compares candidate LLM judges against this reference, and versions both the judge model and the dataset so future agent changes can be measured against the same standard.",
+      "why_it_matters": "Aligning LLM judges with human expert ratings creates a more reliable evaluation metric, reducing drift between automated judgments and expert expectations. Versioned calibration sets enable consistent tracking of model improvements or regressions over time."
+    },
+    {
+      "category": "infrastructure",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Backend and AI engineers can expect dramatically faster inference times for security‑focused LLM workloads, reducing timeout and scaling concerns. The efficiency gains may simplify infrastructure requirements and allow tighter integration of LLM‑based detection into real‑time pipelines.",
+      "event_id": "evt_a5f3fd9c45c2d89f",
+      "first_seen": "2026-12-21T18:57:41Z",
+      "headline": "TrendAI and AWS Reduce Cybersecurity LLM Latency from 214s to 25s, Boost Detection",
+      "last_updated": "2026-12-21T18:57:41Z",
+      "score": 5.515,
+      "sources": [
+        {
+          "source_id": "aws-machine-learning",
+          "title": "Cyber security LLM training and long-context inference at TrendAI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/"
+        }
+      ],
+      "what_happened": "TrendAI, together with AWS Forward Deployed Engineering, optimized a production cyber‑security large language model (LLM). The improvements targeted reasoning quality and long‑context inference efficiency, cutting the 95th‑percentile latency in the us-east-1 region from 214 seconds to 25 seconds and improving detection performance on every evaluated task.",
+      "why_it_matters": "The latency reduction makes the LLM viable for near‑real‑time security analysis, enabling faster threat detection and response. Improved detection across tasks enhances overall security posture, and the efficiency gains can lower compute costs for large‑scale deployments."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "techcrunch-ai"
+          ],
+          "text": "Instinct AI agent now lets you browse Amazon."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "techcrunch-ai"
+          ],
+          "text": "Using Instinct to check out on Amazon requires Alexa."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "the-verge-ai"
+          ],
+          "text": "Instinct has a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "the-verge-ai"
+          ],
+          "text": "Instinct is the first third‑party personal AI assistant to offer an approved Amazon shopping integration."
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "the-verge-ai"
+          ],
+          "text": "Amazon blocked other agents, including Meta's Muse, from shopping on its platform."
+        }
+      ],
+      "confidence": 0.95,
+      "developer_impact": "Backend and AI engineers can now explore integrating Amazon product data into AI agents, but must route checkout through Alexa’s APIs and comply with Amazon’s integration requirements. This adds a new dependency on Alexa voice services and Amazon’s commerce APIs, requiring handling of authentication, rate limits, and possible revenue‑share terms.",
+      "event_id": "evt_d0d62d9c79f15de0",
+      "first_seen": "2026-12-21T14:00:00Z",
+      "headline": "Instinct AI agent gains Amazon product browsing via partnership, checkout through Alexa",
+      "last_updated": "2026-12-21T14:52:36Z",
+      "score": 5.442,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+        },
+        {
+          "source_id": "the-verge-ai",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+        }
+      ],
+      "what_happened": "Instinct announced a partnership with Amazon that gives its AI agent access to Amazon product listings for recommendations. The integration requires users to complete purchases using Alexa, keeping Amazon’s voice assistant in the checkout flow. This makes Instinct the first third‑party personal AI assistant with an approved Amazon shopping integration, after Amazon blocked other agents such as Meta’s Muse.",
+      "why_it_matters": "The deal lets an external AI assistant surface Amazon items directly in its recommendations, expanding AI‑driven commerce and showing Amazon’s willingness to enable third‑party agents under controlled conditions. It may set a precedent for how large retailers grant limited shopping capabilities to AI services while retaining checkout control via their own platforms."
+    }
+  ]
+}
