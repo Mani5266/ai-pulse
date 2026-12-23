@@ -1,0 +1,160 @@
+{
+  "covers_since": "2026-12-22T08:41:28.097824Z",
+  "day": "2026-12-23",
+  "generated_at": "2026-12-23T08:39:06.604640Z",
+  "stats": {
+    "articles": 523,
+    "duplicates_removed": 1,
+    "events": 114,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 27,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 130.6
+  },
+  "stories": [
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.85,
+      "developer_impact": "Backend and AI engineers may need to incorporate adversarial testing of voice pipelines, improve refusal handling logic, and add detection for evolving attack tactics when deploying voice agents.",
+      "event_id": "evt_2535a08067fefffd",
+      "first_seen": "2026-12-23T05:00:00Z",
+      "headline": "Researchers introduce CK-Red, a spoken multi‑turn red‑team attack framework for voice agents",
+      "last_updated": "2026-12-23T05:00:00Z",
+      "score": 6.74,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-cl",
+          "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+          "url": "https://arxiv.org/abs/2612.36128"
+        }
+      ],
+      "what_happened": "The paper CK‑Red presents a method that attacks voice‑based customer‑service agents by conducting spoken, turn‑by‑turn interactions where the attacker changes tactics after each refusal. The authors evaluated the approach on twelve agents from nine vendors – nine speech‑to‑speech models and three cascaded platforms – all running the same airline‑service scenario from τ²‑bench.",
+      "why_it_matters": "The study shows that current voice agents can be manipulated through adaptive spoken dialogs, exposing risks such as unauthorized cancellations, refunds, or data disclosure. It highlights a gap in the security testing of voice‑AI systems and suggests the need for stronger defenses against multi‑turn conversational attacks."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.73,
+      "developer_impact": "Developers will need to adopt the new sparse‑attention kernels and tiered caching API, adjust memory‑management code to handle host‑DRAM KV offload, and may see reduced GPU memory footprints and latency for multi‑turn inference.",
+      "event_id": "evt_37de81411e233cfa",
+      "first_seen": "2026-12-23T05:00:00Z",
+      "headline": "DemandKV introduces learned sparse attention with tiered KV caching to reduce GPU memory use in LLM serving",
+      "last_updated": "2026-12-23T05:00:00Z",
+      "score": 6.44,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+          "url": "https://arxiv.org/abs/2612.35756"
+        }
+      ],
+      "what_happened": "The paper presents DemandKV, a method that learns sparse attention patterns and uses a tiered key‑value cache that keeps active BF16 KV entries on GPU while offloading older entries to host DRAM. This design avoids GPU HBM overflow in multi‑turn LLM applications and reduces PCIe traffic compared to dense attention, while aiming to keep accuracy.",
+      "why_it_matters": "By lowering GPU memory pressure and PCIe bandwidth requirements, the technique can enable longer context windows and more concurrent LLM sessions without sacrificing response quality, which is critical for backend services that run coding agents, tool‑use workflows, or document assistants."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.8,
+      "developer_impact": "Engineers may need to incorporate the power model into training and serving pipelines, adjust resource allocation logic, and possibly use AMD‑provided tooling to monitor and respect power caps during LLM workloads.",
+      "event_id": "evt_4ddb0b58fd430162",
+      "first_seen": "2026-12-23T05:00:00Z",
+      "headline": "Power‑aware planning model introduced for LLM training and serving on AMD Instinct GPUs",
+      "last_updated": "2026-12-23T05:00:00Z",
+      "score": 6.29,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "When Power Is the Limit: Power-Aware Planning for LLM Training and Serving on AMD Instinct GPUs",
+          "url": "https://arxiv.org/abs/2612.35957"
+        }
+      ],
+      "what_happened": "The paper presents a power model that predicts GPU performance when data‑center power caps force AMD Instinct GPUs to run at reduced clock speeds. It shows that uniform power caps or limiting the number of GPUs at full power can cause latency misses and invalidate capacity plans that assume full‑power operation.",
+      "why_it_matters": "Understanding how power limits affect GPU throughput and latency lets operators and engineers size hardware and schedule workloads more accurately, avoiding SLA violations and over‑provisioning in environments where rack or site power budgets are constrained."
+    },
+    {
+      "category": "other",
+      "claims": [
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "openai"
+          ],
+          "text": "ChatGPT for Financial Services uses GPT-6.3 Astra"
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "openai"
+          ],
+          "text": "ChatGPT for Financial Services has stronger financial reasoning"
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "openai"
+          ],
+          "text": "ChatGPT for Financial Services offers improved financial search"
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "openai"
+          ],
+          "text": "ChatGPT for Financial Services includes company screening tools"
+        },
+        {
+          "contradicted_by": [],
+          "status": "unverified",
+          "supported_by": [
+            "openai"
+          ],
+          "text": "ChatGPT for Financial Services provides expanded financial data"
+        }
+      ],
+      "confidence": 0.95,
+      "developer_impact": "Developers can integrate the upgraded service to leverage the stronger reasoning, enhanced search, and screening APIs, giving them access to richer financial data without building custom models.",
+      "event_id": "evt_e5773043faaa32ba",
+      "first_seen": "2026-12-11T19:00:00Z",
+      "headline": "OpenAI launches ChatGPT for Financial Services powered by GPT-6.3 Astra",
+      "last_updated": "2026-12-22T19:00:00Z",
+      "score": 6.07,
+      "sources": [
+        {
+          "source_id": "openai",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        }
+      ],
+      "what_happened": "OpenAI released an updated ChatGPT for Financial Services that runs on the GPT-6.3 Astra model. The upgrade adds stronger financial reasoning, more accurate financial search, new company screening tools, and a broader set of financial data.",
+      "why_it_matters": "The enhancements aim to improve the accuracy and depth of AI-assisted financial analysis, enabling users to obtain better insights, perform more reliable company screening, and retrieve relevant financial information more efficiently."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.95,
+      "developer_impact": "Backend and AI engineers can replicate this approach by feeding production logs into Amazon Bedrock AgentCore and SageMaker AI to fine‑tune open‑weight models via multi‑turn RL, eliminating the need for curated training datasets for similar automation tasks.",
+      "event_id": "evt_68528b694e405a53",
+      "first_seen": "2026-12-22T23:26:22Z",
+      "headline": "Zuora boosts incident triage recall using Amazon Bedrock AgentCore and SageMaker AI",
+      "last_updated": "2026-12-22T23:26:22Z",
+      "score": 5.89,
+      "sources": [
+        {
+          "source_id": "aws-machine-learning",
+          "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/"
+        }
+      ],
+      "what_happened": "Zuora replaced its on‑call incident‑triage LLM (Claude Sonnet 4.5) with the open‑weight Qwen3.6‑27B model, training it solely on production traces. Using Amazon Bedrock AgentCore optimization and multi‑turn reinforcement learning on Amazon SageMaker AI, the new agent raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, without any human‑labeled data.",
+      "why_it_matters": "Higher recall means the automated triage system correctly identifies more critical incidents, reducing response time and manual effort. The result demonstrates that large‑scale RL can be driven by real‑world logs alone, potentially lowering data‑labeling costs and accelerating deployment of AI‑assisted operations."
+    }
+  ]
+}
