@@ -1,0 +1,99 @@
+{
+  "covers_since": "2026-12-23T08:36:56.053306Z",
+  "day": "2026-12-24",
+  "generated_at": "2026-12-24T08:38:48.485384Z",
+  "stats": {
+    "articles": 521,
+    "duplicates_removed": 0,
+    "events": 104,
+    "events_shortlisted": 20,
+    "feeds_failed": 2,
+    "feeds_ok": 23,
+    "model_calls": 26,
+    "model_failures": 1,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 149.6
+  },
+  "stories": [
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.78,
+      "developer_impact": "Developers of financial AI systems may need to implement hierarchical agent routing, confidence‑based stopping logic, and integration of market‑state signals into LLM pipelines to replicate SHARP's approach.",
+      "event_id": "evt_bfab39e8e1695c1f",
+      "first_seen": "2026-12-24T05:00:00Z",
+      "headline": "SHARP introduces hierarchical multi-agent LLM system for corporate bond pricing",
+      "last_updated": "2026-12-24T05:00:00Z",
+      "score": 6.49,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+          "url": "https://arxiv.org/abs/2612.37911"
+        }
+      ],
+      "what_happened": "Researchers released SHARP, a new pipeline that uses a hierarchy of large-language-model agents to price corporate bonds. The system adapts to bond liquidity and market volatility by routing queries through agents that examine trades from progressively broader bond cohorts, stopping when an agent's elicited confidence exceeds a preset threshold. It also incorporates temporal reasoning as described in the abstract.",
+      "why_it_matters": "Corporate bond pricing is difficult due to wide liquidity variation and high sensitivity to market volatility. A confidence‑driven, hierarchical LLM approach can provide more adaptive and potentially more accurate pricing, helping reduce risk and improve decision‑making in fixed‑income trading."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.78,
+      "developer_impact": "Developers building LLM-driven web automation will need to integrate the proposed interactivity-aware filtering step into their pipelines, potentially using the authors’ algorithm or guidelines to preprocess DOM data.",
+      "event_id": "evt_1cc467c613248c12",
+      "first_seen": "2026-12-24T05:00:00Z",
+      "headline": "Interactivity-aware DOM filtering proposed to reduce noise for LLM web agents",
+      "last_updated": "2026-12-24T05:00:00Z",
+      "score": 6.04,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Beyond Markup: Interactivity-Aware DOM Filtering for LLM-Based Web Agents",
+          "url": "https://arxiv.org/abs/2612.38033"
+        }
+      ],
+      "what_happened": "The paper introduces a method that identifies and removes hidden, disabled, or otherwise non-interactive elements from DOM snapshots before they are fed to large-language-model-based web agents, addressing the problem that such elements add irrelevant context.",
+      "why_it_matters": "By limiting the LLM’s input to only UI components a user can see or interact with, the approach aims to improve the agents’ task success and efficiency, avoiding confusion caused by unseen markup."
+    },
+    {
+      "category": "research",
+      "claims": [],
+      "confidence": 0.85,
+      "developer_impact": "Developers can use PEB to test and compare AI agents within their own release pipelines, potentially needing to integrate agents with live deployment workflows and monitoring to meet the benchmark’s criteria.",
+      "event_id": "evt_edec36c9bc013066",
+      "first_seen": "2026-12-24T05:00:00Z",
+      "headline": "New Production Engineering Benchmark evaluates AI agents on live systems",
+      "last_updated": "2026-12-24T05:00:00Z",
+      "score": 5.74,
+      "sources": [
+        {
+          "source_id": "arxiv-cs-ai",
+          "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+          "url": "https://arxiv.org/abs/2612.37838"
+        }
+      ],
+      "what_happened": "The paper introduces the Production Engineering Benchmark (PEB), a benchmark designed to grade AI agents that operate on live production systems. Unlike existing benchmarks that use fixed tests in frozen environments, PEB requires agents to modify running services, ship changes through a release process, and maintain functionality as production evolves.",
+      "why_it_matters": "PEB aims to fill the gap in evaluating AI agents for real‑world engineering tasks, providing a more realistic measure of their ability to handle production‑grade changes and continuous operation, which could guide future research and tooling."
+    },
+    {
+      "category": "ai_agents",
+      "claims": [],
+      "confidence": 0.97,
+      "developer_impact": "Developers can configure external guardrail services through AgentCore policies instead of embedding checks in code, streamlining security integration and enabling centralized policy management.",
+      "event_id": "evt_efa8d64e48766e1a",
+      "first_seen": "2026-12-24T01:38:04Z",
+      "headline": "Amazon Bedrock AgentCore adds third-party guardrail support for AI agents",
+      "last_updated": "2026-12-24T01:38:04Z",
+      "score": 5.69,
+      "sources": [
+        {
+          "source_id": "aws-machine-learning",
+          "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+        }
+      ],
+      "what_happened": "Amazon Bedrock AgentCore now supports third‑party guardrails, allowing security checks from external providers to be applied to agent prompts, model responses, and tool interactions. The final allow/deny decision is made by an AgentCore policy outside the agent's code.",
+      "why_it_matters": "Integrating existing security providers lets organizations enforce consistent safety policies across AI workflows without modifying agent logic, reducing risk of unsafe outputs and simplifying compliance."
+    }
+  ]
+}
