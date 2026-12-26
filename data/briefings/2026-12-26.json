@@ -1,0 +1,118 @@
+{
+  "covers_since": "2026-12-25T08:50:13.759372Z",
+  "day": "2026-12-26",
+  "generated_at": "2026-12-26T08:30:13.929112Z",
+  "stats": {
+    "articles": 468,
+    "duplicates_removed": 0,
+    "events": 15,
+    "events_shortlisted": 15,
+    "feeds_failed": 1,
+    "feeds_ok": 24,
+    "model_calls": 20,
+    "model_failures": 0,
+    "provider": "chain(groq:openai/gpt-oss-120b, openrouter:nvidia/nemotron-3-super-120b-a12b:free)",
+    "runtime_seconds": 79.7
+  },
+  "stories": [
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.3,
+      "developer_impact": "Developers can now download and build on Freenet 1.0.",
+      "event_id": "evt_122c968d7950af2b",
+      "first_seen": "2026-12-25T18:01:56Z",
+      "headline": "Freenet 1.0 released",
+      "last_updated": "2026-12-25T18:01:56Z",
+      "score": 4.553,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Freenet 1.0",
+          "url": "https://freenet.org/about/news/freenet-1-0/"
+        }
+      ],
+      "what_happened": "The Freenet project announced the release of version 1.0, as noted in a Hacker News post titled “Freenet 1.0”.",
+      "why_it_matters": "The new release makes the latest version of the Freenet platform publicly available, allowing users and developers to work with the updated software."
+    },
+    {
+      "category": "product",
+      "claims": [],
+      "confidence": 0.78,
+      "event_id": "evt_37a22749a1c104e7",
+      "first_seen": "2026-12-25T10:00:00Z",
+      "headline": "Miniature trackers enable real-time monitoring of monarch butterfly migration",
+      "last_updated": "2026-12-25T10:00:00Z",
+      "score": 4.253,
+      "sources": [
+        {
+          "source_id": "mit-technology-review",
+          "title": "Tiny trackers are unlocking the lives of insects",
+          "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/"
+        }
+      ],
+      "what_happened": "Researchers attached tiny blue tracking devices to a monarch butterfly and used a phone app to display its movement as a series of blue dots traveling from central Florida through Georgia, Tennessee and into Ohio, providing a continuous visual record of the insect's northward migration.",
+      "why_it_matters": "The ability to follow individual insects in real time gives scientists detailed data on migration routes, timing and habitat use, which can improve ecological research and inform conservation strategies for declining pollinator populations."
+    },
+    {
+      "category": "other",
+      "claims": [],
+      "confidence": 0.4,
+      "developer_impact": "Developers and system administrators should audit Nix update mechanisms and related services for unexpected behavior, and consider reviewing NixOS security configurations.",
+      "event_id": "evt_da2f7bc08c9ff95b",
+      "first_seen": "2026-12-25T14:59:10Z",
+      "headline": "Backdoor Discovered on NixOS Laptop, Masquerading as Nix Update Service",
+      "last_updated": "2026-12-25T14:59:10Z",
+      "score": 4.203,
+      "sources": [
+        {
+          "source_id": "hacker-news",
+          "title": "Found a backdoor on my NixOS laptop",
+          "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
+        }
+      ],
+      "what_happened": "A user reported finding a backdoor on their NixOS laptop. The backdoor was hidden within a component presented as a Nix update service, according to the Hacker News post title.",
+      "why_it_matters": "If the backdoor is functional, it could allow unauthorized access or control of systems running NixOS, raising security concerns for users and administrators of the distribution."
+    },
+    {
+      "category": "policy",
+      "claims": [],
+      "confidence": 0.7,
+      "developer_impact": "Developers may face tighter safety and compliance requirements as new regulations are drafted in response to the pace‑quitting trend, potentially affecting project timelines and tooling.",
+      "event_id": "evt_b41328d61c54e820",
+      "first_seen": "2026-12-25T23:25:29Z",
+      "headline": "AI researchers begin \"pace‑quitting\" over safety concerns, spurring regulatory push",
+      "last_updated": "2026-12-25T23:25:29Z",
+      "score": 3.102,
+      "sources": [
+        {
+          "source_id": "techcrunch-ai",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        }
+      ],
+      "what_happened": "In 2026, AI researchers started \"pace‑quitting\" – voluntarily slowing or leaving projects because they fear AI development is outpacing safety measures. This emerging behavior is driving a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "why_it_matters": "If researchers curb development and regulators respond, the overall pace of AI advancement may slow, altering timelines for advanced AI systems and influencing industry competition and investment strategies."
+    },
+    {
+      "category": "model_release",
+      "claims": [],
+      "confidence": 0.9,
+      "developer_impact": "Developers can adopt the same cookiecutter template and GitHub Actions setup to create and publish their own Datasette plugins, and may use AI assistance like Claude Code to speed development.",
+      "event_id": "evt_ab31e03bd1d23021",
+      "first_seen": "2026-12-25T11:31:54Z",
+      "headline": "Datasette plugin \"datasette-sparklines\" released via automated build pipeline",
+      "last_updated": "2026-12-25T11:31:54Z",
+      "score": 3.087,
+      "sources": [
+        {
+          "source_id": "simon-willison",
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+        }
+      ],
+      "what_happened": "The author demonstrated building a new Datasette plugin called datasette-sparklines using the datasette-plugin cookiecutter template, assisted by Claude Code, and automated the release with GitHub Actions. The plugin renders JSON arrays of numbers as inline sparklines, was published to PyPI, and can be tried in Datasette Lite.",
+      "why_it_matters": "The plugin adds quick visualisation of numeric series directly in Datasette, helping backend and AI engineers explore data without external tools. The documented workflow shows a repeatable, automated path from code to PyPI, lowering friction for extending Datasette functionality."
+    }
+  ]
+}
